@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-11-27T19:42:42.241752+00:00",
-  "generated_at_display": "27/11/2026 19:42 UTC",
+  "generated_at_utc": "2026-11-30T23:46:01.784406+00:00",
+  "generated_at_display": "30/11/2026 23:46 UTC",
   "total_items": 26,
   "items": [
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Three LLM inflection points in twelve months",
-      "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months.\nHere's the video of the talk. In this post I'm going t",
-      "published": "2026-11-24T23:02:07+00:00"
+      "source": "OpenAI Blog",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -18,25 +18,18 @@
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "link": "https://openai.com/index/introducing-shirudo",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "published": "Mon, 23 Nov 2026 21:20:00 GMT"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Week Progress",
+      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "summary": "Tool: Week Progress\n        Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool ",
+      "published": "2026-11-30T19:57:27+00:00"
     },
     {
       "source": "OpenAI Blog",
-      "title": "Connected intelligence for in-house legal",
-      "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT"
+      "title": "People must remain in control of the future",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
     },
     {
       "source": "Google DeepMind",
@@ -75,10 +68,17 @@
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "link": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-      "summary": "GPT 6.2 Astra Solves a Historical Mystery\nHere's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries:\n\nWith only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchb",
-      "published": "2026-11-24T16:53:59+00:00"
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously),",
+      "published": "2026-11-28T17:45:40+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "datasette-mcp 0.4",
+      "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+      "summary": "Release: datasette-mcp 0.4\n        Fixed for compatibility with Datasette 1.0a44.\n    \n    \n        Tags: model-context-protocol, datasette",
+      "published": "2026-11-27T00:26:17+00:00"
     },
     {
       "source": "Anthropic News",
@@ -86,6 +86,13 @@
       "link": "https://www.anthropic.com/news/rss.xml",
       "summary": "",
       "published": ""
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -138,45 +145,38 @@
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "Quoting Jack Despain Zhou",
-      "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostens",
-      "published": "2026-11-26T15:09:31+00:00"
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "summary": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison\nI made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software enginee",
+      "published": "2026-11-29T23:58:09+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "link": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-      "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite\nThis additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025. It was only today that I understood one of its most attract",
-      "published": "2026-11-26T06:08:25+00:00"
+      "title": "sqlite-utils 4.2.2",
+      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "summary": "Release: sqlite-utils 4.2.2\n        A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\n    \n",
+      "published": "2026-11-29T22:28:22+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "link": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News.I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if ",
-      "published": "2026-11-26T05:08:46+00:00"
+      "title": "datasette-charts-pie 0.1a0",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "summary": "Release: datasette-charts-pie 0.1a0\n        I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!\n\n  \n  \n  \n  \n\n\nHere are live demos (in Datasette Li",
+      "published": "2026-11-28T06:28:23+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "Quoting Scott Aaronson",
-      "link": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-      "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo fir",
-      "published": "2026-11-25T23:26:32+00:00"
+      "title": "datasette-charts 0.5a0",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "summary": "Release: datasette-charts 0.5a0\n        After some extensive prototyping, I added three new chart types to Datasette Charts:\n\nCalendar heatmaps, where density of dates over a year is represented as a heatmap calendar.\nBox plots, capturing the variance of a numeric value by repres",
+      "published": "2026-11-28T02:50:55+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-charts 0.3a0",
-      "link": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-      "summary": "Release: datasette-charts 0.3a0\n        I added chart annotations to datasette-charts!\nYou can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three.\nA chart with annotations looks like this:\n\nHere's that same chart in Datasette L",
-      "published": "2026-11-25T18:16:50+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-charts 0.2a1",
-      "link": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
-      "summary": "Release: datasette-charts 0.2a1\n        \nMinor UI improvements:\n\nCollapsing the suggested charts section now leaves the chart visible.\nFollowing a link to a chart opens it with the suggestions collapsed for that visit.\nOn table pages the panel now sits below the \"4,235 rows where",
-      "published": "2026-11-24T06:07:19+00:00"
+      "title": "datasette-charts 0.4a0",
+      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "summary": "Release: datasette-charts 0.4a0\n        The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it ca",
+      "published": "2026-11-27T23:57:17+00:00"
     },
     {
       "source": "Hacker News - AI",
