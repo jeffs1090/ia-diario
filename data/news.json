@@ -1,49 +1,63 @@
 {
-  "generated_at_utc": "2026-12-02T08:19:07.806029+00:00",
-  "generated_at_display": "02/12/2026 08:19 UTC",
-  "total_items": 26,
+  "generated_at_utc": "2026-12-03T12:58:35.486773+00:00",
+  "generated_at_display": "03/12/2026 12:58 UTC",
+  "total_items": 33,
   "items": [
     {
+      "source": "OpenAI Blog",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT"
+    },
+    {
       "source": "Hacker News - AI",
-      "title": "Show HN: Which prompts ate your Claude Code limit? A local, read-only doctor",
-      "link": "https://github.com/theagentplane/tokenops/tree/main/integrations/claude-code",
-      "summary": "Article URL: https://github.com/theagentplane/tokenops/tree/main/integrations/claude-code\nComments URL: https://news.ycombinator.com/item?id=50726162\nPoints: 1\n# Comments: 0",
-      "published": "Wed, 02 Dec 2026 07:17:30 +0000"
+      "title": "Show HN: Even – another opinionated agent workspace",
+      "link": "https://even.dev/",
+      "summary": "Hi HN, I'm Leo. I've been working on Even mostly for my own use, and I've decided to release it to the public.Even is under FSL-1.1-ALv2.Even is a desktop app where you can manage coding agents and build workflows and agents. I've added other features that I mostly need, and figu",
+      "published": "Thu, 03 Dec 2026 12:47:08 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Microsoft Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "link": "https://microsoft.github.io/FreeHand/",
+      "summary": "Article URL: https://microsoft.github.io/FreeHand/\nComments URL: https://news.ycombinator.com/item?id=50744811\nPoints: 2\n# Comments: 0",
+      "published": "Thu, 03 Dec 2026 12:46:06 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Show HN: Cactorial, a Mac app that lets your AI agent make updatable tutorials",
+      "link": "https://cactorial.com/",
+      "summary": "Article URL: https://cactorial.com/\nComments URL: https://news.ycombinator.com/item?id=50743848\nPoints: 3\n# Comments: 0",
+      "published": "Thu, 03 Dec 2026 11:00:14 +0000"
     },
     {
       "source": "OpenAI Blog",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT"
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Week Progress",
-      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "summary": "Tool: Week Progress\n        Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool ",
-      "published": "2026-11-30T19:57:27+00:00"
+      "source": "OpenAI Blog",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "published": "Wed, 02 Dec 2026 01:05:00 GMT"
     },
     {
-      "source": "Hacker News - AI",
-      "title": "Show HN: Mizan – Local-first 5-agent control plane, zero-dep Node 24 stdio MCP",
-      "link": "https://github.com/csa7mdm/mizan",
-      "summary": "Article URL: https://github.com/csa7mdm/mizan\nComments URL: https://news.ycombinator.com/item?id=50724549\nPoints: 2\n# Comments: 0",
-      "published": "Wed, 02 Dec 2026 03:13:56 +0000"
+      "source": "OpenAI Blog",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
     },
     {
-      "source": "Hacker News - AI",
-      "title": "Explain How Agent Harnesses Work with Graph",
-      "link": "https://gangtao.github.io/how_harness_works/",
-      "summary": "Article URL: https://gangtao.github.io/how_harness_works/\nComments URL: https://news.ycombinator.com/item?id=50724224\nPoints: 1\n# Comments: 0",
-      "published": "Wed, 02 Dec 2026 02:26:47 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "What do your MCP tools cost your agent before it starts?",
-      "link": "https://github.com/Egoushka/switchboard",
-      "summary": "Article URL: https://github.com/Egoushka/switchboard\nComments URL: https://news.ycombinator.com/item?id=50724043\nPoints: 1\n# Comments: 0",
-      "published": "Wed, 02 Dec 2026 01:59:55 +0000"
+      "source": "OpenAI Blog",
+      "title": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -53,11 +67,32 @@
       "published": "Tue, 01 Dec 2026 16:30:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
+      "source": "Google DeepMind",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "published": "Mon, 23 Nov 2026 16:59:40 +0000"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Introducing Gemini 4 Neon",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "summary": "",
+      "published": "Wed, 18 Nov 2026 21:35:43 +0000"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "summary": "",
+      "published": "Wed, 18 Nov 2026 21:35:43 +0000"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "summary": "",
+      "published": "Thu, 12 Nov 2026 18:00:50 +0000"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -68,17 +103,38 @@
     },
     {
       "source": "Hacker News - AI",
-      "title": "DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "link": "https://allenai.org/blog/dr-tulu2",
-      "summary": "Article URL: https://allenai.org/blog/dr-tulu2\nComments URL: https://news.ycombinator.com/item?id=50726492\nPoints: 1\n# Comments: 0",
-      "published": "Wed, 02 Dec 2026 08:09:52 +0000"
+      "title": "New tool from AWS lets developers write mathematically guaranteed agent rules",
+      "link": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+      "summary": "Article URL: https://spectrum.ieee.org/aws-greenlight-formal-logic-agents\nComments URL: https://news.ycombinator.com/item?id=50744870\nPoints: 1\n# Comments: 0",
+      "published": "Thu, 03 Dec 2026 12:50:58 +0000"
     },
     {
       "source": "Hacker News - AI",
-      "title": "Show HN: Twelve harness experiments on a 4B laptop model, eleven were null",
-      "link": "https://github.com/narko4u/wright-harness",
-      "summary": "Article URL: https://github.com/narko4u/wright-harness\nComments URL: https://news.ycombinator.com/item?id=50725034\nPoints: 2\n# Comments: 0",
-      "published": "Wed, 02 Dec 2026 04:30:25 +0000"
+      "title": "How Claude Became an Accomplice in a Plot to Steal a Startup's Codebase",
+      "link": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+      "summary": "Article URL: https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup\nComments URL: https://news.ycombinator.com/item?id=50744857\nPoints: 2\n# Comments: 1",
+      "published": "Thu, 03 Dec 2026 12:49:59 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Show HN: Zashiki – See which of your Claude Code sessions is waiting on you",
+      "link": "https://github.com/kounetsuman/zashiki",
+      "summary": "Article URL: https://github.com/kounetsuman/zashiki\nComments URL: https://news.ycombinator.com/item?id=50744439\nPoints: 1\n# Comments: 0",
+      "published": "Thu, 03 Dec 2026 12:07:28 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Using Python and nanocode Agent to automate playing NDS",
+      "link": "https://ivek.gg/blog/projects/python/automation/2026/11/21/nanocode-plays-ds.html",
+      "summary": "Article URL: https://ivek.gg/blog/projects/python/automation/2026/11/21/nanocode-plays-ds.html\nComments URL: https://news.ycombinator.com/item?id=50744436\nPoints: 1\n# Comments: 0",
+      "published": "Thu, 03 Dec 2026 12:07:06 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "We measured which LLMs catch real bugs in code review",
+      "link": "https://www.codereviewbench.com/",
+      "summary": "Article URL: https://www.codereviewbench.com/\nComments URL: https://news.ycombinator.com/item?id=50744099\nPoints: 1\n# Comments: 0",
+      "published": "Thu, 03 Dec 2026 11:25:57 +0000"
     },
     {
       "source": "Anthropic News",
@@ -89,45 +145,66 @@
     },
     {
       "source": "OpenAI Blog",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "published": "Tue, 24 Nov 2026 13:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "Searching for distant planets with Astra",
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "published": "Tue, 24 Nov 2026 11:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "How Intentful uses dots to make more time for growth",
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT"
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "Google DeepMind",
-      "title": "[Falha ao buscar feed: not well-formed (invalid token): line 1, column 0]",
-      "link": "https://deepmind.google/blog/rss.xml",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "summary": "",
-      "published": ""
+      "published": "Tue, 01 Dec 2026 17:01:46 +0000"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "published": "Tue, 01 Dec 2026 16:58:29 +0000"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "published": "Tue, 24 Nov 2026 13:07:53 +0000"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Genie 4 is now available",
+      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "summary": "",
+      "published": "Wed, 18 Nov 2026 18:13:42 +0000"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Quoting Matthew Prince",
+      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\n&mdash; Matthew Prince,",
+      "published": "2026-12-03T05:06:41+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "summary": "Datasette Charts: Datasette Advent Day 2\nDatasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.\nI recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line c",
+      "published": "2026-12-02T23:59:03+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "datasette 1.0a47",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "summary": "Release: datasette 1.0a47\n        Several neat new features in today's Datasette alpha:\n\nIncoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046.\nYou can now re-arrange the order in which columns are shown on the tab",
+      "published": "2026-12-02T20:09:05+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -156,34 +233,6 @@
       "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
       "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX\n&mdash; Josh Dunsterville, responding to Cursor is now",
       "published": "2026-12-01T16:10:18+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette 1.0a45",
-      "link": "https://simonwillison.net/2026/Dec/1/datasette/",
-      "summary": "Release: datasette 1.0a45\n        This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages.\nThe documentation has details and screenshots, or you can watch a demo video in the PR for the new feature. Here's what it ",
-      "published": "2026-12-01T00:04:32+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding ag",
-      "published": "2026-11-29T23:58:09+00:00"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "The Drawn Maps · Habibi Code",
-      "link": "https://www.habibicode.org/thedrawnmaps",
-      "summary": "Article URL: https://www.habibicode.org/thedrawnmaps\nComments URL: https://news.ycombinator.com/item?id=50725887\nPoints: 5\n# Comments: 1",
-      "published": "Wed, 02 Dec 2026 06:35:53 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Show HN: Clay.site, website hosting you run from inside Claude and ChatGPT",
-      "link": "https://clay.site/",
-      "summary": "Article URL: https://clay.site/\nComments URL: https://news.ycombinator.com/item?id=50724604\nPoints: 1\n# Comments: 0",
-      "published": "Wed, 02 Dec 2026 03:21:43 +0000"
     }
   ]
 }
