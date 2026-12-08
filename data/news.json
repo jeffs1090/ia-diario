@@ -1,14 +1,28 @@
 {
-  "generated_at_utc": "2026-12-04T19:29:25.007801+00:00",
-  "generated_at_display": "04/12/2026 19:29 UTC",
+  "generated_at_utc": "2026-12-08T00:06:01.550794+00:00",
+  "generated_at_display": "08/12/2026 00:06 UTC",
   "total_items": 26,
   "items": [
     {
       "source": "OpenAI Blog",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT"
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "published": "Sat, 05 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "datasette-llm 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "summary": "Release: datasette-llm 0.2a0\n        Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can",
+      "published": "2026-12-05T23:12:52+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s",
+      "published": "2026-12-05T18:13:53+00:00"
     },
     {
       "source": "OpenAI Blog",
@@ -23,13 +37,6 @@
       "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "published": "Wed, 02 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "published": "Wed, 02 Dec 2026 01:05:00 GMT"
     },
     {
       "source": "Google DeepMind",
@@ -61,10 +68,24 @@
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "November sponsors-only newsletter",
-      "link": "https://simonwillison.net/2026/Dec/4/november/",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month:\n\nLLM inflection points at AIE Code Summit\nEngineering impact of LLMs on Lenny's Podcast\nMy month of Claude Fable 5.2\nExte",
-      "published": "2026-12-04T18:48:52+00:00"
+      "title": "LLM UI Smells & How to Avoid Them",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "summary": "LLM UI Smells &amp; How to Avoid Them\nEveryone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in tha",
+      "published": "2026-12-07T05:33:18+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)\nA video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\nThis demo also shows Datasette Agent's integration wit",
+      "published": "2026-12-05T23:57:34+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python ",
+      "published": "2026-12-04T23:54:46+00:00"
     },
     {
       "source": "Anthropic News",
@@ -79,6 +100,13 @@
       "link": "https://openai.com/index/expanding-ai-access-california-government",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "published": "Fri, 04 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -131,52 +159,24 @@
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3)\nToday's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label colu",
-      "published": "2026-12-03T23:59:21+00:00"
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live tran",
+      "published": "2026-12-07T21:46:56+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-graphql 3.1a0",
-      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-      "summary": "Release: datasette-graphql 3.1a0\n        The most notable features in this release for the Datasette GraphQL API endpoint plugin:\n\nGraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a",
-      "published": "2026-12-03T19:04:57+00:00"
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\nIn thi",
+      "published": "2026-12-06T21:40:29+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "Quoting Matthew Prince",
-      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\n&mdash; Matthew Prince,",
-      "published": "2026-12-03T05:06:41+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-      "summary": "Datasette Charts: Datasette Advent Day 2\nDatasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.\nI recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line c",
-      "published": "2026-12-02T23:59:03+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette 1.0a47",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "summary": "Release: datasette 1.0a47\n        Several neat new features in today's Datasette alpha:\n\nIncoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046.\nYou can now re-arrange the order in which columns are shown on the tab",
-      "published": "2026-12-02T20:09:05+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1)\nMy open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christ",
-      "published": "2026-12-01T23:59:01+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette 1.0a46",
-      "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-      "summary": "Release: datasette 1.0a46\n        The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas.\nAlso in this release: row pages now list incoming many-to-one foreign key",
-      "published": "2026-12-01T23:08:10+00:00"
+      "title": "Quoting Lawrence Lessig",
+      "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said ",
+      "published": "2026-12-05T06:14:18+00:00"
     },
     {
       "source": "Hacker News - AI",
