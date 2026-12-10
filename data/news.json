@@ -1,8 +1,15 @@
 {
-  "generated_at_utc": "2026-12-08T22:07:11.642770+00:00",
-  "generated_at_display": "08/12/2026 22:07 UTC",
-  "total_items": 33,
+  "generated_at_utc": "2026-12-10T01:09:37.588249+00:00",
+  "generated_at_display": "10/12/2026 01:09 UTC",
+  "total_items": 26,
   "items": [
+    {
+      "source": "OpenAI Blog",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "published": "Wed, 09 Dec 2026 16:00:00 GMT"
+    },
     {
       "source": "OpenAI Blog",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -12,24 +19,24 @@
     },
     {
       "source": "Simon Willison (LLM/agents)",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)\ndatasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp) to serve local models that can then be prompted through Datasette Age",
+      "published": "2026-12-09T23:56:27+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
       "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
       "link": "https://simonwillison.net/2026/Dec/7/llm/",
       "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\nI've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.\nI demonstrate the two biggest",
       "published": "2026-12-07T23:57:32+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-llm 0.2a0",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "summary": "Release: datasette-llm 0.2a0\n        Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can",
-      "published": "2026-12-05T23:12:52+00:00"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Amazon blocked my AI agent from shopping. Walmart let it check out",
-      "link": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
-      "summary": "Article URL: https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html\nComments URL: https://news.ycombinator.com/item?id=50814817\nPoints: 5\n# Comments: 5",
-      "published": "Tue, 08 Dec 2026 21:25:42 +0000"
+      "source": "OpenAI Blog",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "published": "Wed, 09 Dec 2026 18:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -44,13 +51,6 @@
       "link": "https://openai.com/index/millennium-expands-openai-access",
       "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
       "published": "Tue, 08 Dec 2026 05:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "published": "Thu, 03 Dec 2026 14:00:00 GMT"
     },
     {
       "source": "Google DeepMind",
@@ -81,67 +81,18 @@
       "published": "2026-12-08T19:17:25+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-llm 0.3a0",
-      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-      "summary": "Release: datasette-llm 0.3a0\n        \n\nUsers with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database,",
-      "published": "2026-12-07T07:03:41+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "LLM UI Smells & How to Avoid Them",
-      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "summary": "LLM UI Smells &amp; How to Avoid Them\nEveryone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in tha",
-      "published": "2026-12-07T05:33:18+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)\nA video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\nThis demo also shows Datasette Agent's integration wit",
-      "published": "2026-12-05T23:57:34+00:00"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Show HN: A browser engine that tells the agent when its click did nothing",
-      "link": "https://protocolis.co/",
-      "summary": "Article URL: https://protocolis.co/\nComments URL: https://news.ycombinator.com/item?id=50815264\nPoints: 1\n# Comments: 0",
-      "published": "Tue, 08 Dec 2026 22:00:31 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Claude AUP now prohibits developing cryptographic attacks",
-      "link": "https://www.anthropic.com/legal/aup",
-      "summary": "Article URL: https://www.anthropic.com/legal/aup\nComments URL: https://news.ycombinator.com/item?id=50815147\nPoints: 4\n# Comments: 2",
-      "published": "Tue, 08 Dec 2026 21:51:16 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Whose Agent Is It, Anyway?",
-      "link": "https://joshstrange.com/2026/12/08/whose-agent-is-it-anyway/",
-      "summary": "Article URL: https://joshstrange.com/2026/12/08/whose-agent-is-it-anyway/\nComments URL: https://news.ycombinator.com/item?id=50814866\nPoints: 2\n# Comments: 0",
-      "published": "Tue, 08 Dec 2026 21:30:05 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Genetic quirk allows horses to harness fart chemical for stamina, study finds",
-      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study",
-      "summary": "Article URL: https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study\nComments URL: https://news.ycombinator.com/item?id=50814643\nPoints: 2\n# Comments: 1",
-      "published": "Tue, 08 Dec 2026 21:11:01 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Anthropic bans cryptography research using Claude",
-      "link": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
-      "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2130349842480402538\nComments URL: https://news.ycombinator.com/item?id=50814500\nPoints: 20\n# Comments: 4",
-      "published": "Tue, 08 Dec 2026 20:59:19 +0000"
-    },
-    {
       "source": "Anthropic News",
       "title": "[Falha ao buscar feed: HTTP Error 404: Not Found]",
       "link": "https://www.anthropic.com/news/rss.xml",
       "summary": "",
       "published": ""
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "published": "Wed, 09 Dec 2026 09:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -156,20 +107,6 @@
       "link": "https://openai.com/index/expanding-ai-access-california-government",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "published": "Fri, 04 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "How we measure alignment",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "published": "Thu, 03 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "Google DeepMind",
@@ -208,31 +145,45 @@
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live tran",
-      "published": "2026-12-07T21:46:56+00:00"
+      "title": "datasette 1.0a48",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "summary": "Release: datasette 1.0a48\n        Another substantial feature release for the Datasette alpha series:\n\nA new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR.\nA much improved UI for creating restricte",
+      "published": "2026-12-09T05:52:48+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\nIn thi",
-      "published": "2026-12-06T21:40:29+00:00"
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host file",
+      "published": "2026-12-09T04:01:29+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "summary": "The Datasette JSON API (Datasette Advent Day 8)\nA video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using",
+      "published": "2026-12-08T23:58:28+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Earshot: speech to text that stays on your device",
+      "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "summary": "Earshot: speech to text that stays on your device\nI wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...\n... or so",
+      "published": "2026-12-08T22:38:00+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "datasette 0.65.7",
+      "link": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "summary": "Release: datasette 0.65.7\n        \n\nFixed an exception caused by a POST to a non-write canned query. (#3172)\n\n\n    \n    \n        Tags: datasette",
+      "published": "2026-12-08T03:34:43+00:00"
     },
     {
       "source": "Hacker News - AI",
-      "title": "Testing async code without sleeping",
-      "link": "https://train-it.eu/blog/testing-async-code/",
-      "summary": "Article URL: https://train-it.eu/blog/testing-async-code/\nComments URL: https://news.ycombinator.com/item?id=50815107\nPoints: 1\n# Comments: 0",
-      "published": "Tue, 08 Dec 2026 21:47:46 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Show HN: Claude reverse-engineered Apple Icon Composer and ported it to the web",
-      "link": "https://apple-icon-composer.vercel.app/",
-      "summary": "Article URL: https://apple-icon-composer.vercel.app/\nComments URL: https://news.ycombinator.com/item?id=50815014\nPoints: 1\n# Comments: 1",
-      "published": "Tue, 08 Dec 2026 21:40:33 +0000"
+      "title": "[Falha ao buscar feed: HTTP Error 502: Bad Gateway]",
+      "link": "https://hnrss.org/newest?q=Claude+Code+OR+agent+harness+OR+subagent&count=25",
+      "summary": "",
+      "published": ""
     }
   ]
 }
