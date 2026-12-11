@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-10T01:09:37.588249+00:00",
-  "generated_at_display": "10/12/2026 01:09 UTC",
-  "total_items": 26,
+  "generated_at_utc": "2026-12-11T03:57:44.154475+00:00",
+  "generated_at_display": "11/12/2026 03:57 UTC",
+  "total_items": 33,
   "items": [
     {
       "source": "OpenAI Blog",
@@ -11,13 +11,6 @@
       "published": "Wed, 09 Dec 2026 16:00:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "published": "Sat, 05 Dec 2026 09:00:00 GMT"
-    },
-    {
       "source": "Simon Willison (LLM/agents)",
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
@@ -25,11 +18,39 @@
       "published": "2026-12-09T23:56:27+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "link": "https://simonwillison.net/2026/Dec/7/llm/",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\nI've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.\nI demonstrate the two biggest",
-      "published": "2026-12-07T23:57:32+00:00"
+      "source": "Hacker News - AI",
+      "title": "Show HN: GoshCoder bring your own agent and get it supervised",
+      "link": "https://github.com/goshitsarch-eng/GoshCoder",
+      "summary": "So one of the things that’s been annoying me with being smaller AI models is sometimes they make silly\nmistakes and coping and pasting between coding agents manually is madness.Anyway I’ve been working on GoshCoder that lets you use your own existing coding agent and subscription",
+      "published": "Fri, 11 Dec 2026 02:18:39 +0000"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "published": "Thu, 10 Dec 2026 15:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "published": "Thu, 10 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "published": "Thu, 10 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Reconstructing molecular structures with AI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -46,13 +67,6 @@
       "published": "Tue, 08 Dec 2026 18:00:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
-    },
-    {
       "source": "Google DeepMind",
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -67,18 +81,46 @@
       "published": "Wed, 18 Nov 2026 21:35:43 +0000"
     },
     {
-      "source": "Google DeepMind",
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "summary": "",
-      "published": "Wed, 18 Nov 2026 21:35:43 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "summary": "Release: datasette-llama-server-mac 1.1.1a0\n        A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + ",
+      "published": "2026-12-09T22:58:54+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "Quoting Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\n&mdash; Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis\n",
-      "published": "2026-12-08T19:17:25+00:00"
+      "title": "datasette-llama-server 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "summary": "Release: datasette-llama-server 0.1a0\n        The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.\nThe server als",
+      "published": "2026-12-09T22:49:53+00:00"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Uber Evals 1M Agent Skill Invocations a Month",
+      "link": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/",
+      "summary": "Article URL: https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/\nComments URL: https://news.ycombinator.com/item?id=50848380\nPoints: 1\n# Comments: 0",
+      "published": "Fri, 11 Dec 2026 03:55:52 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Show HN: Agent Skill that turns a photo into a Zepp OS watch face",
+      "link": "https://github.com/antann/WatchFaceSkill",
+      "summary": "Article URL: https://github.com/antann/WatchFaceSkill\nComments URL: https://news.ycombinator.com/item?id=50847922\nPoints: 1\n# Comments: 0",
+      "published": "Fri, 11 Dec 2026 02:50:48 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "GitHub -Claude-exit: Salvage all Claude Code sessions and data",
+      "link": "https://github.com/0xSero/claude-exit",
+      "summary": "Article URL: https://github.com/0xSero/claude-exit\nComments URL: https://news.ycombinator.com/item?id=50847374\nPoints: 4\n# Comments: 1",
+      "published": "Fri, 11 Dec 2026 01:31:19 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Give Claude Hands",
+      "link": "https://www.freelancer.com/agents/claude",
+      "summary": "Article URL: https://www.freelancer.com/agents/claude\nComments URL: https://news.ycombinator.com/item?id=50847366\nPoints: 2\n# Comments: 0",
+      "published": "Fri, 11 Dec 2026 01:30:28 +0000"
     },
     {
       "source": "Anthropic News",
@@ -95,18 +137,18 @@
       "published": "Wed, 09 Dec 2026 09:00:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+      "source": "Google DeepMind",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary": "",
+      "published": "Thu, 10 Dec 2026 17:06:40 +0000"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "published": "Fri, 04 Dec 2026 16:00:00 GMT"
+      "source": "Google DeepMind",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "published": "Thu, 10 Dec 2026 13:59:25 +0000"
     },
     {
       "source": "Google DeepMind",
@@ -137,11 +179,32 @@
       "published": "Tue, 24 Nov 2026 13:07:53 +0000"
     },
     {
-      "source": "Google DeepMind",
-      "title": "Genie 4 is now available",
-      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "summary": "",
-      "published": "Wed, 18 Nov 2026 18:13:42 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)\nI added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows ho",
+      "published": "2026-12-10T23:29:13+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "sqlite-utils 4.3",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "summary": "Release: sqlite-utils 4.3\n        As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example:\nsqlite-utils create-tabl",
+      "published": "2026-12-10T23:17:18+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Quoting Claude Model 4",
+      "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and",
+      "published": "2026-12-10T07:35:15+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "PSF Fundraiser campaign for 2026",
+      "link": "https://simonwillison.net/2026/Dec/10/donate/",
+      "summary": "PSF Fundraiser campaign for 2026\nOur Python Software Foundation annual fundraiser page now has a tool for making your own snake!\nHere's mine - I decided to recreate myself as a karaoke snake:\n\nGreat work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head o",
+      "published": "2026-12-10T01:39:20+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -151,39 +214,25 @@
       "published": "2026-12-09T05:52:48+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host file",
-      "published": "2026-12-09T04:01:29+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-      "summary": "The Datasette JSON API (Datasette Advent Day 8)\nA video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using",
-      "published": "2026-12-08T23:58:28+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Earshot: speech to text that stays on your device",
-      "link": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "summary": "Earshot: speech to text that stays on your device\nI wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...\n... or so",
-      "published": "2026-12-08T22:38:00+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette 0.65.7",
-      "link": "https://simonwillison.net/2026/Dec/8/datasette/",
-      "summary": "Release: datasette 0.65.7\n        \n\nFixed an exception caused by a POST to a non-write canned query. (#3172)\n\n\n    \n    \n        Tags: datasette",
-      "published": "2026-12-08T03:34:43+00:00"
+      "source": "Hacker News - AI",
+      "title": "Elevated errors for Claude Fable 5.2, Mythos 5.2 and Opus 5.5 fast mode",
+      "link": "https://status.claude.com/incidents/ny2cxjf1b0hr",
+      "summary": "Article URL: https://status.claude.com/incidents/ny2cxjf1b0hr\nComments URL: https://news.ycombinator.com/item?id=50848166\nPoints: 1\n# Comments: 0",
+      "published": "Fri, 11 Dec 2026 03:25:12 +0000"
     },
     {
       "source": "Hacker News - AI",
-      "title": "[Falha ao buscar feed: HTTP Error 502: Bad Gateway]",
-      "link": "https://hnrss.org/newest?q=Claude+Code+OR+agent+harness+OR+subagent&count=25",
-      "summary": "",
-      "published": ""
+      "title": "Browser Automation as a Code Optimization Problem",
+      "link": "https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem",
+      "summary": "Article URL: https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem\nComments URL: https://news.ycombinator.com/item?id=50848101\nPoints: 1\n# Comments: 0",
+      "published": "Fri, 11 Dec 2026 03:15:35 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Microsoft's new MAI Code 2.1 matches GPT-6.2 Astra's performance",
+      "link": "https://www.neowin.net/news/microsofts-new-mai-code-21-matches-gpt-62-astras-performance-at-a-fraction-of-the-cost/",
+      "summary": "Article URL: https://www.neowin.net/news/microsofts-new-mai-code-21-matches-gpt-62-astras-performance-at-a-fraction-of-the-cost/\nComments URL: https://news.ycombinator.com/item?id=50847928\nPoints: 1\n# Comments: 0",
+      "published": "Fri, 11 Dec 2026 02:50:54 +0000"
     }
   ]
 }
