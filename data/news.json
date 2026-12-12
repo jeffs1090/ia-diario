@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-11T03:57:44.154475+00:00",
-  "generated_at_display": "11/12/2026 03:57 UTC",
+  "generated_at_utc": "2026-12-12T03:48:23.652336+00:00",
+  "generated_at_display": "12/12/2026 03:48 UTC",
   "total_items": 33,
   "items": [
     {
@@ -11,18 +11,25 @@
       "published": "Wed, 09 Dec 2026 16:00:00 GMT"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)\ndatasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp) to serve local models that can then be prompted through Datasette Age",
-      "published": "2026-12-09T23:56:27+00:00"
+      "source": "Hacker News - AI",
+      "title": "Show HN: Tack – an Anthropic-first agent harness for the terminal",
+      "link": "https://github.com/Kris1225-hash/tack",
+      "summary": "Article URL: https://github.com/Kris1225-hash/tack\nComments URL: https://news.ycombinator.com/item?id=50860357\nPoints: 1\n# Comments: 0",
+      "published": "Fri, 11 Dec 2026 22:45:12 +0000"
     },
     {
       "source": "Hacker News - AI",
-      "title": "Show HN: GoshCoder bring your own agent and get it supervised",
-      "link": "https://github.com/goshitsarch-eng/GoshCoder",
-      "summary": "So one of the things that’s been annoying me with being smaller AI models is sometimes they make silly\nmistakes and coping and pasting between coding agents manually is madness.Anyway I’ve been working on GoshCoder that lets you use your own existing coding agent and subscription",
-      "published": "Fri, 11 Dec 2026 02:18:39 +0000"
+      "title": "Show HN: AntiGravity Unreal Studio– Headless UE5.9 and Blender Bpy Agent Harness",
+      "link": "https://github.com/AGI-CEO/AntiGravity-Game-Dev",
+      "summary": "Headless-first multi-agent harness for Unreal Engine 5.6–5.9 and Blender (bpy) in Google Antigravity, with UBT/CLI MCP bridges and .uasset safety hooks.\n\nComments URL: https://news.ycombinator.com/item?id=50860131\nPoints: 2\n# Comments: 0",
+      "published": "Fri, 11 Dec 2026 22:19:52 +0000"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "GPT-6.3 Astra",
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "summary": "GPT-6.3 Astra\nPresumably OpenAI's last flagship model of 2026? It looks like it's a really good one.\nOpenAI's self-reported benchmarks are strong:\n\nOn Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per ta",
+      "published": "2026-12-11T22:30:41+00:00"
     },
     {
       "source": "OpenAI Blog",
@@ -60,13 +67,6 @@
       "published": "Wed, 09 Dec 2026 18:00:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "published": "Tue, 08 Dec 2026 18:00:00 GMT"
-    },
-    {
       "source": "Google DeepMind",
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -74,53 +74,32 @@
       "published": "Mon, 23 Nov 2026 16:59:40 +0000"
     },
     {
-      "source": "Google DeepMind",
-      "title": "Introducing Gemini 4 Neon",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "summary": "",
-      "published": "Wed, 18 Nov 2026 21:35:43 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\nThe datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.\nThe latest release of that plugin adds support for Datas",
+      "published": "2026-12-11T23:52:35+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "summary": "Release: datasette-llama-server-mac 1.1.1a0\n        A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + ",
-      "published": "2026-12-09T22:58:54+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-llama-server 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "summary": "Release: datasette-llama-server 0.1a0\n        The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.\nThe server als",
-      "published": "2026-12-09T22:49:53+00:00"
+      "title": "datasette-graphql 3.2a0",
+      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "summary": "Release: datasette-graphql 3.2a0\n        \n\nOptional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110\n\n\nDemonstrated in my latest advent video.\n    \n    \n        Tags:",
+      "published": "2026-12-11T21:16:05+00:00"
     },
     {
       "source": "Hacker News - AI",
-      "title": "Uber Evals 1M Agent Skill Invocations a Month",
-      "link": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/",
-      "summary": "Article URL: https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/\nComments URL: https://news.ycombinator.com/item?id=50848380\nPoints: 1\n# Comments: 0",
-      "published": "Fri, 11 Dec 2026 03:55:52 +0000"
+      "title": "Show HN: Dossier – An open platform for sharing agent artifacts",
+      "link": "https://github.com/ohseeeye/dossier",
+      "summary": "Dossier is a small CLI/server for sharing artifacts generated by agents. I made this after a period of bouncing around between Claude, Codex, and Antigravity and having a different \"artifact\" experience when wanting to share an output with coworkers.I have a history of working wi",
+      "published": "Fri, 11 Dec 2026 20:49:11 +0000"
     },
     {
       "source": "Hacker News - AI",
-      "title": "Show HN: Agent Skill that turns a photo into a Zepp OS watch face",
-      "link": "https://github.com/antann/WatchFaceSkill",
-      "summary": "Article URL: https://github.com/antann/WatchFaceSkill\nComments URL: https://news.ycombinator.com/item?id=50847922\nPoints: 1\n# Comments: 0",
-      "published": "Fri, 11 Dec 2026 02:50:48 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "GitHub -Claude-exit: Salvage all Claude Code sessions and data",
-      "link": "https://github.com/0xSero/claude-exit",
-      "summary": "Article URL: https://github.com/0xSero/claude-exit\nComments URL: https://news.ycombinator.com/item?id=50847374\nPoints: 4\n# Comments: 1",
-      "published": "Fri, 11 Dec 2026 01:31:19 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Give Claude Hands",
-      "link": "https://www.freelancer.com/agents/claude",
-      "summary": "Article URL: https://www.freelancer.com/agents/claude\nComments URL: https://news.ycombinator.com/item?id=50847366\nPoints: 2\n# Comments: 0",
-      "published": "Fri, 11 Dec 2026 01:30:28 +0000"
+      "title": "I Built Claude Code. Here's Where I Think A.I. Is Headed",
+      "link": "https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html",
+      "summary": "Article URL: https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html\nComments URL: https://news.ycombinator.com/item?id=50857223\nPoints: 3\n# Comments: 0",
+      "published": "Fri, 11 Dec 2026 18:44:00 +0000"
     },
     {
       "source": "Anthropic News",
@@ -131,10 +110,24 @@
     },
     {
       "source": "OpenAI Blog",
-      "title": "How much water and electricity does AI use?",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "published": "Wed, 09 Dec 2026 09:00:00 GMT"
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "published": "Fri, 11 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "published": "Fri, 11 Dec 2026 14:59:34 +0000"
     },
     {
       "source": "Google DeepMind",
@@ -180,6 +173,13 @@
     },
     {
       "source": "Simon Willison (LLM/agents)",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "summary": "Unpatched critical vulnerabilities in orjson\nTrail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. \nIf you use it to handle JSON from untrusted sources (a very common use case ",
+      "published": "2026-12-11T08:30:19+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
       "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
       "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
       "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)\nI added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows ho",
@@ -207,32 +207,32 @@
       "published": "2026-12-10T01:39:20+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette 1.0a48",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "summary": "Release: datasette 1.0a48\n        Another substantial feature release for the Datasette alpha series:\n\nA new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR.\nA much improved UI for creating restricte",
-      "published": "2026-12-09T05:52:48+00:00"
+      "source": "Hacker News - AI",
+      "title": "US Air Force restricts software delivery platform after Chinese code discovery",
+      "link": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/",
+      "summary": "Article URL: https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/\nComments URL: https://news.ycombinator.com/item?id=50859480\nPoints: 7\n# Comments: 1",
+      "published": "Fri, 11 Dec 2026 21:25:56 +0000"
     },
     {
       "source": "Hacker News - AI",
-      "title": "Elevated errors for Claude Fable 5.2, Mythos 5.2 and Opus 5.5 fast mode",
-      "link": "https://status.claude.com/incidents/ny2cxjf1b0hr",
-      "summary": "Article URL: https://status.claude.com/incidents/ny2cxjf1b0hr\nComments URL: https://news.ycombinator.com/item?id=50848166\nPoints: 1\n# Comments: 0",
-      "published": "Fri, 11 Dec 2026 03:25:12 +0000"
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\nComments URL: https://news.ycombinator.com/item?id=50859326\nPoints: 286\n# Comments: 118",
+      "published": "Fri, 11 Dec 2026 21:12:51 +0000"
     },
     {
       "source": "Hacker News - AI",
-      "title": "Browser Automation as a Code Optimization Problem",
-      "link": "https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem",
-      "summary": "Article URL: https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem\nComments URL: https://news.ycombinator.com/item?id=50848101\nPoints: 1\n# Comments: 0",
-      "published": "Fri, 11 Dec 2026 03:15:35 +0000"
+      "title": "Code Is All You Need",
+      "link": "https://edward40.com/p/code-is-all-you-need/",
+      "summary": "Article URL: https://edward40.com/p/code-is-all-you-need/\nComments URL: https://news.ycombinator.com/item?id=50858299\nPoints: 2\n# Comments: 0",
+      "published": "Fri, 11 Dec 2026 19:52:20 +0000"
     },
     {
       "source": "Hacker News - AI",
-      "title": "Microsoft's new MAI Code 2.1 matches GPT-6.2 Astra's performance",
-      "link": "https://www.neowin.net/news/microsofts-new-mai-code-21-matches-gpt-62-astras-performance-at-a-fraction-of-the-cost/",
-      "summary": "Article URL: https://www.neowin.net/news/microsofts-new-mai-code-21-matches-gpt-62-astras-performance-at-a-fraction-of-the-cost/\nComments URL: https://news.ycombinator.com/item?id=50847928\nPoints: 1\n# Comments: 0",
-      "published": "Fri, 11 Dec 2026 02:50:54 +0000"
+      "title": "LongCodeZip: Compress Long Context for Code Language Models (2025)",
+      "link": "https://arxiv.org/abs/2510.00446",
+      "summary": "Article URL: https://arxiv.org/abs/2510.00446\nComments URL: https://news.ycombinator.com/item?id=50858068\nPoints: 1\n# Comments: 1",
+      "published": "Fri, 11 Dec 2026 19:37:07 +0000"
     }
   ]
 }
