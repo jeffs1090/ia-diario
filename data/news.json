@@ -1,28 +1,14 @@
 {
-  "generated_at_utc": "2026-12-16T04:53:00.438047+00:00",
-  "generated_at_display": "16/12/2026 04:53 UTC",
-  "total_items": 33,
+  "generated_at_utc": "2026-12-16T20:05:24.073646+00:00",
+  "generated_at_display": "16/12/2026 20:05 UTC",
+  "total_items": 26,
   "items": [
     {
-      "source": "Hacker News - AI",
-      "title": "Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama",
-      "link": "https://github.com/Hash-7777/HashGentic-CLI",
-      "summary": "I made my fully capable cli agent fully in rust and free open sourced MIT , compatible with OLLama and cloud providers with subagents and extra fast interface and all the setting u might need :)\n\nComments URL: https://news.ycombinator.com/item?id=50912641\nPoints: 1\n# Comments: 0",
-      "published": "Tue, 15 Dec 2026 23:53:58 +0000"
-    },
-    {
       "source": "OpenAI Blog",
-      "title": "Is insurance the answer?",
-      "link": "https://openai.com/index/is-insurance-the-answer",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Mash – Multi Agent Super Harness",
-      "link": "https://github.com/diffen/mash-harness",
-      "summary": "Article URL: https://github.com/diffen/mash-harness\nComments URL: https://news.ycombinator.com/item?id=50913093\nPoints: 2\n# Comments: 0",
-      "published": "Wed, 16 Dec 2026 00:42:02 +0000"
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -46,11 +32,18 @@
       "published": "Mon, 14 Dec 2026 20:00:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "link": "https://openai.com/index/preserving-human-understanding",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "published": "Mon, 14 Dec 2026 12:00:00 GMT"
+      "source": "Google DeepMind",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 20:03:38 +0000"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 16:00:35 +0000"
     },
     {
       "source": "Google DeepMind",
@@ -88,32 +81,18 @@
       "published": "2026-12-15T22:50:58+00:00"
     },
     {
-      "source": "Hacker News - AI",
-      "title": "Claude Code Cost: What Teams Spend and How to Control It",
-      "link": "https://unmeshed.io/blog/claude-code-cost",
-      "summary": "Article URL: https://unmeshed.io/blog/claude-code-cost\nComments URL: https://news.ycombinator.com/item?id=50915043\nPoints: 1\n# Comments: 0",
-      "published": "Wed, 16 Dec 2026 04:50:39 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Ask HN: is there a way to resume codex review from Claude code?",
-      "link": "https://news.ycombinator.com/item?id=50913300",
-      "summary": "I’m using Claude code for coding and running codex adversarial reviews as plugins. As my code complexity has gone up and by now it’s pretty polished without easy to find flaws, I have run into situations where the whole 5-hour codex credit is exhausted without the review finishin",
-      "published": "Wed, 16 Dec 2026 01:03:48 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "I gave Claude Code, Codex and Hermes one shared memory with Hindsight",
-      "link": "https://kextcache.com/hindsight-ai-memory-setup-guide/",
-      "summary": "Article URL: https://kextcache.com/hindsight-ai-memory-setup-guide/\nComments URL: https://news.ycombinator.com/item?id=50912871\nPoints: 2\n# Comments: 0",
-      "published": "Wed, 16 Dec 2026 00:18:12 +0000"
-    },
-    {
       "source": "Anthropic News",
       "title": "[Falha ao buscar feed: HTTP Error 404: Not Found]",
       "link": "https://www.anthropic.com/news/rss.xml",
       "summary": "",
       "published": ""
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -165,18 +144,11 @@
       "published": "Thu, 10 Dec 2026 13:59:25 +0000"
     },
     {
-      "source": "Google DeepMind",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "summary": "",
-      "published": "Tue, 08 Dec 2026 14:20:38 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "summary": "",
-      "published": "Tue, 01 Dec 2026 17:01:46 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "datasette 1.0a49",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "summary": "Release: datasette 1.0a49\n        I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.\nThe release also",
+      "published": "2026-12-16T05:30:37+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -207,32 +179,11 @@
       "published": "2026-12-14T23:01:10+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "sqlite-utils 4.4",
-      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "summary": "Release: sqlite-utils 4.4\n        \ntable.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. (#1064)\n\nThat feature was sugges",
-      "published": "2026-12-14T22:41:58+00:00"
-    },
-    {
       "source": "Hacker News - AI",
-      "title": "Rivian details Claude AI integration, Tesla-like driving technologies",
-      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "summary": "Article URL: https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html\nComments URL: https://news.ycombinator.com/item?id=50913907\nPoints: 7\n# Comments: 0",
-      "published": "Wed, 16 Dec 2026 02:14:03 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Nine months and $5k on Claude: it kept saying 'done' when nothing worked",
-      "link": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94",
-      "summary": "Article URL: https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94\nComments URL: https://news.ycombinator.com/item?id=50912581\nPoints: 12\n# Comments: 12",
-      "published": "Tue, 15 Dec 2026 23:47:48 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Hack: A typeface designed for source code (2015)",
-      "link": "https://sourcefoundry.org/hack/",
-      "summary": "Article URL: https://sourcefoundry.org/hack/\nComments URL: https://news.ycombinator.com/item?id=50912438\nPoints: 2\n# Comments: 2",
-      "published": "Tue, 15 Dec 2026 23:33:59 +0000"
+      "title": "[Falha ao buscar feed: The read operation timed out]",
+      "link": "https://hnrss.org/newest?q=Claude+Code+OR+agent+harness+OR+subagent&count=25",
+      "summary": "",
+      "published": ""
     }
   ]
 }
