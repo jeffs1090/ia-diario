@@ -1,14 +1,42 @@
 {
-  "generated_at_utc": "2026-12-15T08:04:21.223581+00:00",
-  "generated_at_display": "15/12/2026 08:04 UTC",
-  "total_items": 26,
+  "generated_at_utc": "2026-12-16T04:53:00.438047+00:00",
+  "generated_at_display": "16/12/2026 04:53 UTC",
+  "total_items": 33,
   "items": [
+    {
+      "source": "Hacker News - AI",
+      "title": "Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama",
+      "link": "https://github.com/Hash-7777/HashGentic-CLI",
+      "summary": "I made my fully capable cli agent fully in rust and free open sourced MIT , compatible with OLLama and cloud providers with subagents and extra fast interface and all the setting u might need :)\n\nComments URL: https://news.ycombinator.com/item?id=50912641\nPoints: 1\n# Comments: 0",
+      "published": "Tue, 15 Dec 2026 23:53:58 +0000"
+    },
     {
       "source": "OpenAI Blog",
       "title": "Is insurance the answer?",
       "link": "https://openai.com/index/is-insurance-the-answer",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "published": "Mon, 14 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Mash – Multi Agent Super Harness",
+      "link": "https://github.com/diffen/mash-harness",
+      "summary": "Article URL: https://github.com/diffen/mash-harness\nComments URL: https://news.ycombinator.com/item?id=50913093\nPoints: 2\n# Comments: 0",
+      "published": "Wed, 16 Dec 2026 00:42:02 +0000"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "published": "Tue, 15 Dec 2026 06:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -25,46 +53,60 @@
       "published": "Mon, 14 Dec 2026 12:00:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+      "source": "Google DeepMind",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 17:53:30 +0000"
     },
     {
       "source": "Google DeepMind",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "published": "Mon, 23 Nov 2026 16:59:40 +0000"
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 09:55:26 +0000"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)\nEarlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal.\nshot-scraper video uses a YAML form",
-      "published": "2026-12-13T23:45:15+00:00"
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)\nFly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January.\nI've been looking for ways to add sandboxed cod",
+      "published": "2026-12-15T23:54:07+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.\nI'll share some of my own experiments and dig into how it achie",
-      "published": "2026-12-13T22:16:51+00:00"
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0\n        A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0. See today's video demo for details.\n    \n    \n        Tags: datasette-agent, datasette, fly, sandboxin",
+      "published": "2026-12-15T22:58:14+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-auth-atproto 0.1",
-      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "summary": "Release: datasette-auth-atproto 0.1\n        A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI",
-      "published": "2026-12-12T23:35:39+00:00"
+      "title": "datasette-agent-sandbox 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "summary": "Release: datasette-agent-sandbox 0.1a0\n        An underlying abstraction that currently powers just datasette-agent-sandbox-sprites.\n    \n    \n        Tags: datasette-agent, sandboxing, datasette",
+      "published": "2026-12-15T22:50:58+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\nThe datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.\nThe latest release of that plugin adds support for Datas",
-      "published": "2026-12-11T23:52:35+00:00"
+      "source": "Hacker News - AI",
+      "title": "Claude Code Cost: What Teams Spend and How to Control It",
+      "link": "https://unmeshed.io/blog/claude-code-cost",
+      "summary": "Article URL: https://unmeshed.io/blog/claude-code-cost\nComments URL: https://news.ycombinator.com/item?id=50915043\nPoints: 1\n# Comments: 0",
+      "published": "Wed, 16 Dec 2026 04:50:39 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Ask HN: is there a way to resume codex review from Claude code?",
+      "link": "https://news.ycombinator.com/item?id=50913300",
+      "summary": "I’m using Claude code for coding and running codex adversarial reviews as plugins. As my code complexity has gone up and by now it’s pretty polished without easy to find flaws, I have run into situations where the whole 5-hour codex credit is exhausted without the review finishin",
+      "published": "Wed, 16 Dec 2026 01:03:48 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "I gave Claude Code, Codex and Hermes one shared memory with Hindsight",
+      "link": "https://kextcache.com/hindsight-ai-memory-setup-guide/",
+      "summary": "Article URL: https://kextcache.com/hindsight-ai-memory-setup-guide/\nComments URL: https://news.ycombinator.com/item?id=50912871\nPoints: 2\n# Comments: 0",
+      "published": "Wed, 16 Dec 2026 00:18:12 +0000"
     },
     {
       "source": "Anthropic News",
@@ -75,31 +117,31 @@
     },
     {
       "source": "OpenAI Blog",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
       "title": "Meet Skydive",
       "link": "https://openai.com/index/meet-skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "published": "Mon, 14 Dec 2026 18:00:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "How teams across MIXI build software with Codex",
-      "link": "https://openai.com/business/customer-stories/mixi-codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "published": "Fri, 11 Dec 2026 19:00:00 GMT"
+      "source": "Google DeepMind",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 18:01:30 +0000"
     },
     {
       "source": "Google DeepMind",
@@ -137,18 +179,18 @@
       "published": "Tue, 01 Dec 2026 17:01:46 +0000"
     },
     {
-      "source": "Google DeepMind",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "published": "Tue, 01 Dec 2026 16:58:29 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "datasette-secrets 0.3a1",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "summary": "Release: datasette-secrets 0.3a1\n        This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database.\nThe new release fixes one minor bug and upgrades the UI.\n\n    \n    \n       ",
+      "published": "2026-12-15T22:27:05+00:00"
     },
     {
-      "source": "Google DeepMind",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "published": "Tue, 24 Nov 2026 13:07:53 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Ask HN: How do I stop getting dumber",
+      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "summary": "My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News.Stay curious.\nOne of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).\nIn an interview in the \"Coders at Work\" boo",
+      "published": "2026-12-15T15:58:40+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -172,18 +214,25 @@
       "published": "2026-12-14T22:41:58+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\nThis video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasett",
-      "published": "2026-12-12T23:54:53+00:00"
+      "source": "Hacker News - AI",
+      "title": "Rivian details Claude AI integration, Tesla-like driving technologies",
+      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html\nComments URL: https://news.ycombinator.com/item?id=50913907\nPoints: 7\n# Comments: 0",
+      "published": "Wed, 16 Dec 2026 02:14:03 +0000"
     },
     {
       "source": "Hacker News - AI",
-      "title": "[Falha ao buscar feed: HTTP Error 502: Bad Gateway]",
-      "link": "https://hnrss.org/newest?q=Claude+Code+OR+agent+harness+OR+subagent&count=25",
-      "summary": "",
-      "published": ""
+      "title": "Nine months and $5k on Claude: it kept saying 'done' when nothing worked",
+      "link": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94",
+      "summary": "Article URL: https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94\nComments URL: https://news.ycombinator.com/item?id=50912581\nPoints: 12\n# Comments: 12",
+      "published": "Tue, 15 Dec 2026 23:47:48 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Hack: A typeface designed for source code (2015)",
+      "link": "https://sourcefoundry.org/hack/",
+      "summary": "Article URL: https://sourcefoundry.org/hack/\nComments URL: https://news.ycombinator.com/item?id=50912438\nPoints: 2\n# Comments: 2",
+      "published": "Tue, 15 Dec 2026 23:33:59 +0000"
     }
   ]
 }
