@@ -1,8 +1,36 @@
 {
-  "generated_at_utc": "2026-12-16T20:05:24.073646+00:00",
-  "generated_at_display": "16/12/2026 20:05 UTC",
-  "total_items": 26,
+  "generated_at_utc": "2026-12-17T16:58:31.742275+00:00",
+  "generated_at_display": "17/12/2026 16:58 UTC",
+  "total_items": 33,
   "items": [
+    {
+      "source": "Hacker News - AI",
+      "title": "Show HN: Omnimodal harness to increase the bandwidth of human-agent interaction",
+      "link": "https://github.com/Bicycle-HQ/bicycle-app",
+      "summary": "Hi HN, Bicycle is a Mac app where you talk to your coding agents (Claude Code, Codex, OpenCode, Pi) and they answer back in whatever form explains the work best: a short spoken summary, diagram, diff, chart, video, or even a plain html game to help you understand what it's trying",
+      "published": "Thu, 17 Dec 2026 16:03:12 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Show HN: profiler-md – Let your coding agent read performance profiles",
+      "link": "https://github.com/TomerAberbach/profiler-md",
+      "summary": "Hi HN!profiler-md is a CLI and JS library that converts performance profiles to Markdown across many formats (e.g. pprof), profilers (e.g. py-spy), and languages (e.g. Rust). It handles call stack profiles, call graphs, heap snapshots, and traces.Here's part of the output for a N",
+      "published": "Thu, 17 Dec 2026 15:52:11 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "link": "https://www.impulselabs.ai/",
+      "summary": "Hi HN,I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by con",
+      "published": "Thu, 17 Dec 2026 15:08:05 +0000"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+    },
     {
       "source": "OpenAI Blog",
       "title": "How Deutsche Telekom turns conversation into connection",
@@ -61,6 +89,20 @@
     },
     {
       "source": "Simon Willison (LLM/agents)",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "summary": "Datasette Enrichments (Datasette Advent Day 16)\nDatasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.\nThe latest release adds support for Datasette Agent, so your agent can now ",
+      "published": "2026-12-16T23:54:15+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "xkcd 3338: Internet Friends",
+      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "summary": "xkcd 3338: Internet Friends\nToday's xkcd is beautiful, and worth spending some time with (it's a long one).\n\n    Via Lobste.rs\n\n\n    Tags: internet-history, xkcd, ai, generative-ai, llms",
+      "published": "2026-12-16T22:17:40+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
       "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
       "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
       "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)\nFly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January.\nI've been looking for ways to add sandboxed cod",
@@ -79,6 +121,13 @@
       "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
       "summary": "Release: datasette-agent-sandbox 0.1a0\n        An underlying abstraction that currently powers just datasette-agent-sandbox-sprites.\n    \n    \n        Tags: datasette-agent, sandboxing, datasette",
       "published": "2026-12-15T22:50:58+00:00"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Generative UI for Agent Decisions",
+      "link": "https://kosuke.ai/blog/generative-ui-for-ai-agents",
+      "summary": "Article URL: https://kosuke.ai/blog/generative-ui-for-ai-agents\nComments URL: https://news.ycombinator.com/item?id=50937850\nPoints: 2\n# Comments: 0",
+      "published": "Thu, 17 Dec 2026 16:00:58 +0000"
     },
     {
       "source": "Anthropic News",
@@ -107,13 +156,6 @@
       "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "published": "Tue, 15 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "Meet Skydive",
-      "link": "https://openai.com/index/meet-skydive",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT"
     },
     {
       "source": "Google DeepMind",
@@ -145,45 +187,52 @@
     },
     {
       "source": "Simon Willison (LLM/agents)",
+      "title": "datasette-enrichments 0.7a0",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "summary": "Release: datasette-enrichments 0.7a0\n        Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.\nThis new release of the base plugin upgrades enrichments f",
+      "published": "2026-12-16T22:37:40+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "California Brown Pelican",
+      "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, USIt's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding seas",
+      "published": "2026-12-16T16:35:00+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
       "title": "datasette 1.0a49",
       "link": "https://simonwillison.net/2026/Dec/16/datasette/",
       "summary": "Release: datasette 1.0a49\n        I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.\nThe release also",
       "published": "2026-12-16T05:30:37+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-secrets 0.3a1",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-      "summary": "Release: datasette-secrets 0.3a1\n        This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database.\nThe new release fixes one minor bug and upgrades the UI.\n\n    \n    \n       ",
-      "published": "2026-12-15T22:27:05+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Ask HN: How do I stop getting dumber",
-      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-      "summary": "My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News.Stay curious.\nOne of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).\nIn an interview in the \"Coders at Work\" boo",
-      "published": "2026-12-15T15:58:40+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "summary": "Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)\nToday's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" (PR here), which adds a UI to Datasette for refactoring a denormalized table by extrac",
-      "published": "2026-12-14T23:52:55+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Quoting Sarah Drasner",
-      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "summary": "AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]\nYou don't need a Google-sized platform team to care anymore. If you're building plugin",
-      "published": "2026-12-14T23:01:10+00:00"
+      "source": "Hacker News - AI",
+      "title": "I still need to review code. So I made a macOS app to do it",
+      "link": "https://pullwave.app",
+      "summary": "Article URL: https://pullwave.app\nComments URL: https://news.ycombinator.com/item?id=50938337\nPoints: 1\n# Comments: 0",
+      "published": "Thu, 17 Dec 2026 16:32:14 +0000"
     },
     {
       "source": "Hacker News - AI",
-      "title": "[Falha ao buscar feed: The read operation timed out]",
-      "link": "https://hnrss.org/newest?q=Claude+Code+OR+agent+harness+OR+subagent&count=25",
-      "summary": "",
-      "published": ""
+      "title": "Beyond search smuggling: 693 Claude API calls on user premises and two internets",
+      "link": "https://pawelkapica.substack.com/p/beyond-search-smuggling",
+      "summary": "Article URL: https://pawelkapica.substack.com/p/beyond-search-smuggling\nComments URL: https://news.ycombinator.com/item?id=50937531\nPoints: 1\n# Comments: 0",
+      "published": "Thu, 17 Dec 2026 15:42:56 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Trusting the bytes: Automated formal verification at the machine code level",
+      "link": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+      "summary": "Article URL: https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level\nComments URL: https://news.ycombinator.com/item?id=50937484\nPoints: 2\n# Comments: 1",
+      "published": "Thu, 17 Dec 2026 15:40:02 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Formal verification for AI-written code",
+      "link": "https://agensus.ai/blog/formal-verification-for-ai-written-code/",
+      "summary": "Article URL: https://agensus.ai/blog/formal-verification-for-ai-written-code/\nComments URL: https://news.ycombinator.com/item?id=50937339\nPoints: 2\n# Comments: 1",
+      "published": "Thu, 17 Dec 2026 15:32:50 +0000"
     }
   ]
 }
