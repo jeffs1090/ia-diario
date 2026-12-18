@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2026-12-17T16:58:31.742275+00:00",
-  "generated_at_display": "17/12/2026 16:58 UTC",
-  "total_items": 33,
+  "generated_at_utc": "2026-12-18T16:31:32.345073+00:00",
+  "generated_at_display": "18/12/2026 16:31 UTC",
+  "total_items": 19,
   "items": [
     {
-      "source": "Hacker News - AI",
-      "title": "Show HN: Omnimodal harness to increase the bandwidth of human-agent interaction",
-      "link": "https://github.com/Bicycle-HQ/bicycle-app",
-      "summary": "Hi HN, Bicycle is a Mac app where you talk to your coding agents (Claude Code, Codex, OpenCode, Pi) and they answer back in whatever form explains the work best: a short spoken summary, diagram, diff, chart, video, or even a plain html game to help you understand what it's trying",
-      "published": "Thu, 17 Dec 2026 16:03:12 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "llm-openai-via-codex 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "summary": "Release: llm-openai-via-codex 0.1a1\n        I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.\n    \n    \n        Tags: openai, llm",
+      "published": "2026-12-18T07:10:13+00:00"
     },
     {
-      "source": "Hacker News - AI",
-      "title": "Show HN: profiler-md – Let your coding agent read performance profiles",
-      "link": "https://github.com/TomerAberbach/profiler-md",
-      "summary": "Hi HN!profiler-md is a CLI and JS library that converts performance profiles to Markdown across many formats (e.g. pprof), profilers (e.g. py-spy), and languages (e.g. Rust). It handles call stack profiles, call graphs, heap snapshots, and traces.Here's part of the output for a N",
-      "published": "Thu, 17 Dec 2026 15:52:11 +0000"
+      "source": "OpenAI Blog",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     {
-      "source": "Hacker News - AI",
-      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "link": "https://www.impulselabs.ai/",
-      "summary": "Hi HN,I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by con",
-      "published": "Thu, 17 Dec 2026 15:08:05 +0000"
+      "source": "OpenAI Blog",
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "published": "Thu, 17 Dec 2026 17:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -53,39 +53,11 @@
       "published": "Tue, 15 Dec 2026 06:00:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "published": "Mon, 14 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 20:03:38 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 16:00:35 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 17:53:30 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 09:55:26 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "summary": "Release: datasette-enrichments-re2 0.2a0\n        Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library.\nThis version adds hints for Datasette Agent (see recent video), a preview of the expected edits, and uses m",
+      "published": "2026-12-17T01:02:01+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -93,41 +65,6 @@
       "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
       "summary": "Datasette Enrichments (Datasette Advent Day 16)\nDatasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.\nThe latest release adds support for Datasette Agent, so your agent can now ",
       "published": "2026-12-16T23:54:15+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "xkcd 3338: Internet Friends",
-      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "summary": "xkcd 3338: Internet Friends\nToday's xkcd is beautiful, and worth spending some time with (it's a long one).\n\n    Via Lobste.rs\n\n\n    Tags: internet-history, xkcd, ai, generative-ai, llms",
-      "published": "2026-12-16T22:17:40+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)\nFly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January.\nI've been looking for ways to add sandboxed cod",
-      "published": "2026-12-15T23:54:07+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0\n        A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0. See today's video demo for details.\n    \n    \n        Tags: datasette-agent, datasette, fly, sandboxin",
-      "published": "2026-12-15T22:58:14+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-agent-sandbox 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "summary": "Release: datasette-agent-sandbox 0.1a0\n        An underlying abstraction that currently powers just datasette-agent-sandbox-sprites.\n    \n    \n        Tags: datasette-agent, sandboxing, datasette",
-      "published": "2026-12-15T22:50:58+00:00"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Generative UI for Agent Decisions",
-      "link": "https://kosuke.ai/blog/generative-ui-for-ai-agents",
-      "summary": "Article URL: https://kosuke.ai/blog/generative-ui-for-ai-agents\nComments URL: https://news.ycombinator.com/item?id=50937850\nPoints: 2\n# Comments: 0",
-      "published": "Thu, 17 Dec 2026 16:00:58 +0000"
     },
     {
       "source": "Anthropic News",
@@ -151,88 +88,53 @@
       "published": "Tue, 15 Dec 2026 18:00:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "published": "Tue, 15 Dec 2026 08:00:00 GMT"
-    },
-    {
       "source": "Google DeepMind",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "title": "[Falha ao buscar feed: not well-formed (invalid token): line 1, column 0]",
+      "link": "https://deepmind.google/blog/rss.xml",
       "summary": "",
-      "published": "Tue, 15 Dec 2026 18:01:30 +0000"
+      "published": ""
     },
     {
-      "source": "Google DeepMind",
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "published": "Fri, 11 Dec 2026 14:59:34 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Quoting Hang Xu",
+      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]\n\nInstead of deciding what to build, designers will make decisions on which feat",
+      "published": "2026-12-18T08:03:51+00:00"
     },
     {
-      "source": "Google DeepMind",
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Quoting Gilad Edelman",
+      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world …",
+      "published": "2026-12-18T00:27:27+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "UK mountains in the Grand Canyon",
+      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "summary": "Tool: UK mountains in the Grand Canyon\n        When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire ",
+      "published": "2026-12-17T22:32:19+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)\nToday's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Pape",
+      "published": "2026-12-17T21:14:21+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "re2-pyodide v1.1.20261208",
+      "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "summary": "Release: re2-pyodide v1.1.20261208\n        Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.\n",
+      "published": "2026-12-17T00:42:42+00:00"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "[Falha ao buscar feed: HTTP Error 502: Bad Gateway]",
+      "link": "https://hnrss.org/newest?q=Claude+Code+OR+agent+harness+OR+subagent&count=25",
       "summary": "",
-      "published": "Thu, 10 Dec 2026 17:06:40 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "published": "Thu, 10 Dec 2026 13:59:25 +0000"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-enrichments 0.7a0",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "summary": "Release: datasette-enrichments 0.7a0\n        Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.\nThis new release of the base plugin upgrades enrichments f",
-      "published": "2026-12-16T22:37:40+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "California Brown Pelican",
-      "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, USIt's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding seas",
-      "published": "2026-12-16T16:35:00+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette 1.0a49",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "summary": "Release: datasette 1.0a49\n        I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.\nThe release also",
-      "published": "2026-12-16T05:30:37+00:00"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "I still need to review code. So I made a macOS app to do it",
-      "link": "https://pullwave.app",
-      "summary": "Article URL: https://pullwave.app\nComments URL: https://news.ycombinator.com/item?id=50938337\nPoints: 1\n# Comments: 0",
-      "published": "Thu, 17 Dec 2026 16:32:14 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Beyond search smuggling: 693 Claude API calls on user premises and two internets",
-      "link": "https://pawelkapica.substack.com/p/beyond-search-smuggling",
-      "summary": "Article URL: https://pawelkapica.substack.com/p/beyond-search-smuggling\nComments URL: https://news.ycombinator.com/item?id=50937531\nPoints: 1\n# Comments: 0",
-      "published": "Thu, 17 Dec 2026 15:42:56 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Trusting the bytes: Automated formal verification at the machine code level",
-      "link": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
-      "summary": "Article URL: https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level\nComments URL: https://news.ycombinator.com/item?id=50937484\nPoints: 2\n# Comments: 1",
-      "published": "Thu, 17 Dec 2026 15:40:02 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Formal verification for AI-written code",
-      "link": "https://agensus.ai/blog/formal-verification-for-ai-written-code/",
-      "summary": "Article URL: https://agensus.ai/blog/formal-verification-for-ai-written-code/\nComments URL: https://news.ycombinator.com/item?id=50937339\nPoints: 2\n# Comments: 1",
-      "published": "Thu, 17 Dec 2026 15:32:50 +0000"
+      "published": ""
     }
   ]
 }
