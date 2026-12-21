@@ -1,14 +1,35 @@
 {
-  "generated_at_utc": "2026-12-18T16:31:32.345073+00:00",
-  "generated_at_display": "18/12/2026 16:31 UTC",
-  "total_items": 19,
+  "generated_at_utc": "2026-12-21T19:58:33.319578+00:00",
+  "generated_at_display": "21/12/2026 19:58 UTC",
+  "total_items": 26,
   "items": [
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "llm-openai-via-codex 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "summary": "Release: llm-openai-via-codex 0.1a1\n        I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.\n    \n    \n        Tags: openai, llm",
-      "published": "2026-12-18T07:10:13+00:00"
+      "source": "OpenAI Blog",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "published": "Mon, 21 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "The next generation of game development",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "published": "Mon, 21 Dec 2026 05:44:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -18,53 +39,32 @@
       "published": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "Global post-election report",
-      "link": "https://openai.com/index/global-post-election-report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "published": "Thu, 17 Dec 2026 17:00:00 GMT"
+      "source": "Google DeepMind",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 20:03:38 +0000"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+      "source": "Google DeepMind",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 16:00:35 +0000"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+      "source": "Google DeepMind",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 17:53:30 +0000"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "link": "https://openai.com/index/enterprise-ai-in-2027",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "published": "Tue, 15 Dec 2026 06:00:00 GMT"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-enrichments-re2 0.2a0",
-      "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "summary": "Release: datasette-enrichments-re2 0.2a0\n        Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library.\nThis version adds hints for Datasette Agent (see recent video), a preview of the expected edits, and uses m",
-      "published": "2026-12-17T01:02:01+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "summary": "Datasette Enrichments (Datasette Advent Day 16)\nDatasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.\nThe latest release adds support for Datasette Agent, so your agent can now ",
-      "published": "2026-12-16T23:54:15+00:00"
+      "source": "Google DeepMind",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 09:55:26 +0000"
     },
     {
       "source": "Anthropic News",
@@ -75,59 +75,108 @@
     },
     {
       "source": "OpenAI Blog",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "published": "Mon, 21 Dec 2026 06:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+      "title": "Market beyond your means",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "Google DeepMind",
-      "title": "[Falha ao buscar feed: not well-formed (invalid token): line 1, column 0]",
-      "link": "https://deepmind.google/blog/rss.xml",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "summary": "",
-      "published": ""
+      "published": "Tue, 15 Dec 2026 18:01:30 +0000"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "published": "Fri, 11 Dec 2026 14:59:34 +0000"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary": "",
+      "published": "Thu, 10 Dec 2026 17:06:40 +0000"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "published": "Thu, 10 Dec 2026 13:59:25 +0000"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "Quoting Hang Xu",
-      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]\n\nInstead of deciding what to build, designers will make decisions on which feat",
-      "published": "2026-12-18T08:03:51+00:00"
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\nUntil recently, self-hosting Datasette Lite on your own site has been ",
+      "published": "2026-12-20T22:50:17+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "Quoting Gilad Edelman",
-      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world …",
-      "published": "2026-12-18T00:27:27+00:00"
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\nA behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Cla",
+      "published": "2026-12-19T23:56:01+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "UK mountains in the Grand Canyon",
-      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "summary": "Tool: UK mountains in the Grand Canyon\n        When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire ",
-      "published": "2026-12-17T22:32:19+00:00"
+      "title": "Quoting Maciej Cegłowski",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants",
+      "published": "2026-12-19T21:53:24+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)\nToday's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Pape",
-      "published": "2026-12-17T21:14:21+00:00"
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18)\nTwo new plugins for Datasette Advent today:\n\ndatasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table\ndatasette-open-data-search searches Socrat",
+      "published": "2026-12-18T21:31:00+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
-      "title": "re2-pyodide v1.1.20261208",
-      "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "summary": "Release: re2-pyodide v1.1.20261208\n        Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.\n",
-      "published": "2026-12-17T00:42:42+00:00"
+      "title": "datasette-import-from-url 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "summary": "Release: datasette-import-from-url 0.1a1\n        The other of the two new plugins demonstrated in today's advent video.\n    \n    \n        Tags: datasette",
+      "published": "2026-12-18T19:58:31+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "datasette-open-data-search 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "summary": "Release: datasette-open-data-search 0.1a0\n        One of the two new plugins demonstrated in today's advent video.\n    \n    \n        Tags: datasette",
+      "published": "2026-12-18T19:54:46+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "summary": "Release: ijson-pyodide 3.6.0.post1\n        See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.\nYou can use it in pyproject.tom",
+      "published": "2026-12-18T17:30:39+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "summary": "Release: datasette-unsafe-root-for-all 0.1a0\n        A really simple Datasette plugin - here's the full implementation:\nfrom datasette import hookimpl\n\n@hookimpl\ndef actor_from_request():\n    return {\"id\": \"root\"}\n\nI found myself wanting this for my local development servers - ru",
+      "published": "2026-12-18T15:33:37+00:00"
     },
     {
       "source": "Hacker News - AI",
