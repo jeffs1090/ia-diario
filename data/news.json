@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-21T19:58:33.319578+00:00",
-  "generated_at_display": "21/12/2026 19:58 UTC",
+  "generated_at_utc": "2026-12-22T17:45:19.055773+00:00",
+  "generated_at_display": "22/12/2026 17:45 UTC",
   "total_items": 26,
   "items": [
     {
@@ -9,6 +9,20 @@
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "published": "Fri, 18 Dec 2026 11:30:00 GMT"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "published": "Tue, 22 Dec 2026 14:02:46 +0000"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -26,16 +40,16 @@
     },
     {
       "source": "OpenAI Blog",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "published": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     {
@@ -67,6 +81,20 @@
       "published": "Tue, 15 Dec 2026 09:55:26 +0000"
     },
     {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Quoting Artificial Analysis",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2\nClaude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previo",
+      "published": "2026-12-21T23:59:32+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free r",
+      "published": "2026-12-21T23:47:39+00:00"
+    },
+    {
       "source": "Anthropic News",
       "title": "[Falha ao buscar feed: HTTP Error 404: Not Found]",
       "link": "https://www.anthropic.com/news/rss.xml",
@@ -82,17 +110,10 @@
     },
     {
       "source": "OpenAI Blog",
-      "title": "Market beyond your means",
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "Google DeepMind",
@@ -116,11 +137,11 @@
       "published": "Thu, 10 Dec 2026 17:06:40 +0000"
     },
     {
-      "source": "Google DeepMind",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "published": "Thu, 10 Dec 2026 13:59:25 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "summary": "Datasette Files (Datasette Advent Day 21)\ndatasette-files is a plugin that adds file storage and management to Datasette.\nFile content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3.\nFiles can be attached to existing rows,",
+      "published": "2026-12-21T20:27:51+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -158,29 +179,8 @@
       "published": "2026-12-18T19:58:31+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-open-data-search 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "summary": "Release: datasette-open-data-search 0.1a0\n        One of the two new plugins demonstrated in today's advent video.\n    \n    \n        Tags: datasette",
-      "published": "2026-12-18T19:54:46+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "summary": "Release: ijson-pyodide 3.6.0.post1\n        See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.\nYou can use it in pyproject.tom",
-      "published": "2026-12-18T17:30:39+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "summary": "Release: datasette-unsafe-root-for-all 0.1a0\n        A really simple Datasette plugin - here's the full implementation:\nfrom datasette import hookimpl\n\n@hookimpl\ndef actor_from_request():\n    return {\"id\": \"root\"}\n\nI found myself wanting this for my local development servers - ru",
-      "published": "2026-12-18T15:33:37+00:00"
-    },
-    {
       "source": "Hacker News - AI",
-      "title": "[Falha ao buscar feed: HTTP Error 502: Bad Gateway]",
+      "title": "[Falha ao buscar feed: The read operation timed out]",
       "link": "https://hnrss.org/newest?q=Claude+Code+OR+agent+harness+OR+subagent&count=25",
       "summary": "",
       "published": ""
