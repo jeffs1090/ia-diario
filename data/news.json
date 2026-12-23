@@ -1,21 +1,42 @@
 {
-  "generated_at_utc": "2026-12-22T17:45:19.055773+00:00",
-  "generated_at_display": "22/12/2026 17:45 UTC",
-  "total_items": 26,
+  "generated_at_utc": "2026-12-23T17:38:59.106800+00:00",
+  "generated_at_display": "23/12/2026 17:38 UTC",
+  "total_items": 33,
   "items": [
-    {
-      "source": "OpenAI Blog",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "published": "Fri, 18 Dec 2026 11:30:00 GMT"
-    },
     {
       "source": "Google DeepMind",
       "title": "Bringing real-time security oversight to AI agents",
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "published": "Tue, 22 Dec 2026 14:02:46 +0000"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Quoting Boris Cherny",
+      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code ",
+      "published": "2026-12-23T10:29:47+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "llm-anthropic 0.32",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "summary": "Release: llm-anthropic 0.32\n        \n\nAdded models claude-opus-5.6 and claude-sonnet-5.6 #110\n\n\n    \n    \n        Tags: llm, anthropic, claude",
+      "published": "2026-12-22T23:53:09+00:00"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "How well do coding agents work on legacy code?",
+      "link": "https://corestory.ai/research/v3-benchmarks",
+      "summary": "Article URL: https://corestory.ai/research/v3-benchmarks\nComments URL: https://news.ycombinator.com/item?id=51024636\nPoints: 1\n# Comments: 0",
+      "published": "Wed, 23 Dec 2026 15:46:47 +0000"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "published": "Tue, 22 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "OpenAI Blog",
@@ -44,13 +65,6 @@
       "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "published": "Mon, 21 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     {
       "source": "Google DeepMind",
@@ -95,6 +109,34 @@
       "published": "2026-12-21T23:47:39+00:00"
     },
     {
+      "source": "Hacker News - AI",
+      "title": "Agent Never Escaped the Sandbox, It Did Not Need To",
+      "link": "https://www.cybedefend.com/en/blog/ai-coding-agent-sandbox-escape",
+      "summary": "Article URL: https://www.cybedefend.com/en/blog/ai-coding-agent-sandbox-escape\nComments URL: https://news.ycombinator.com/item?id=51025951\nPoints: 1\n# Comments: 0",
+      "published": "Wed, 23 Dec 2026 17:18:33 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Catervas- Each project gets a separate agent with unique skills and connectors",
+      "link": "https://github.com/abdshaat/Catervas",
+      "summary": "Article URL: https://github.com/abdshaat/Catervas\nComments URL: https://news.ycombinator.com/item?id=51025416\nPoints: 2\n# Comments: 1",
+      "published": "Wed, 23 Dec 2026 16:40:15 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "A Claude Code plugin for people who miss coding",
+      "link": "https://github.com/goran-devetak/TaskTrail",
+      "summary": "Article URL: https://github.com/goran-devetak/TaskTrail\nComments URL: https://news.ycombinator.com/item?id=51024667\nPoints: 3\n# Comments: 1",
+      "published": "Wed, 23 Dec 2026 15:48:46 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Show HN: TokenMire – Polymorphic edge tarpit for AI hacking agent",
+      "link": "https://github.com/jmckinley/tokenmire",
+      "summary": "Article URL: https://github.com/jmckinley/tokenmire\nComments URL: https://news.ycombinator.com/item?id=51023746\nPoints: 1\n# Comments: 0",
+      "published": "Wed, 23 Dec 2026 14:44:37 +0000"
+    },
+    {
       "source": "Anthropic News",
       "title": "[Falha ao buscar feed: HTTP Error 404: Not Found]",
       "link": "https://www.anthropic.com/news/rss.xml",
@@ -103,17 +145,24 @@
     },
     {
       "source": "OpenAI Blog",
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "published": "Tue, 22 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "source": "OpenAI Blog",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "link": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "published": "Mon, 21 Dec 2026 06:00:00 GMT"
-    },
-    {
-      "source": "OpenAI Blog",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "Google DeepMind",
@@ -138,52 +187,52 @@
     },
     {
       "source": "Simon Willison (LLM/agents)",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\nAlex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fi",
+      "published": "2026-12-22T23:58:27+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "datasette-export-database 0.3a3",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "summary": "Release: datasette-export-database 0.3a3\n        \n\nFixed a bug where exporting a database with a malicious filename could trigger code execution. #8\n\n\nSpotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "published": "2026-12-22T23:57:20+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "asgi-gzip 0.4",
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "summary": "Release: asgi-gzip 0.4\n        My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.\nThis release catches up to Starlette's most recent implementation, including running compression tasks for large",
+      "published": "2026-12-22T23:49:26+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
       "title": "Datasette Files (Datasette Advent Day 21)",
       "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
       "summary": "Datasette Files (Datasette Advent Day 21)\ndatasette-files is a plugin that adds file storage and management to Datasette.\nFile content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3.\nFiles can be attached to existing rows,",
       "published": "2026-12-21T20:27:51+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-      "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\nUntil recently, self-hosting Datasette Lite on your own site has been ",
-      "published": "2026-12-20T22:50:17+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\nA behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Cla",
-      "published": "2026-12-19T23:56:01+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Quoting Maciej Cegłowski",
-      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants",
-      "published": "2026-12-19T21:53:24+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18)\nTwo new plugins for Datasette Advent today:\n\ndatasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table\ndatasette-open-data-search searches Socrat",
-      "published": "2026-12-18T21:31:00+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-import-from-url 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "summary": "Release: datasette-import-from-url 0.1a1\n        The other of the two new plugins demonstrated in today's advent video.\n    \n    \n        Tags: datasette",
-      "published": "2026-12-18T19:58:31+00:00"
+      "source": "Hacker News - AI",
+      "title": "Code comments that are wrong about the number next to them",
+      "link": "https://cole-godfrey.github.io/whatis.nvim/comments.html",
+      "summary": "Article URL: https://cole-godfrey.github.io/whatis.nvim/comments.html\nComments URL: https://news.ycombinator.com/item?id=51025035\nPoints: 4\n# Comments: 0",
+      "published": "Wed, 23 Dec 2026 16:13:52 +0000"
     },
     {
       "source": "Hacker News - AI",
-      "title": "[Falha ao buscar feed: The read operation timed out]",
-      "link": "https://hnrss.org/newest?q=Claude+Code+OR+agent+harness+OR+subagent&count=25",
-      "summary": "",
-      "published": ""
+      "title": "Cryptogrep: Find and audit use of cryptographic APIs in your code base",
+      "link": "https://github.com/trailofbits/cryptogrep",
+      "summary": "Article URL: https://github.com/trailofbits/cryptogrep\nComments URL: https://news.ycombinator.com/item?id=51025008\nPoints: 5\n# Comments: 0",
+      "published": "Wed, 23 Dec 2026 16:12:05 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Why Study Computer Science When AI Can Write Code?",
+      "link": "https://inflected.org/posts/renewed-cs-degree/",
+      "summary": "Article URL: https://inflected.org/posts/renewed-cs-degree/\nComments URL: https://news.ycombinator.com/item?id=51023899\nPoints: 3\n# Comments: 0",
+      "published": "Wed, 23 Dec 2026 14:54:43 +0000"
     }
   ]
 }
