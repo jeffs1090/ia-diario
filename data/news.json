@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-23T17:38:59.106800+00:00",
-  "generated_at_display": "23/12/2026 17:38 UTC",
-  "total_items": 33,
+  "generated_at_utc": "2026-12-24T17:28:30.221344+00:00",
+  "generated_at_display": "24/12/2026 17:28 UTC",
+  "total_items": 19,
   "items": [
     {
-      "source": "Google DeepMind",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "published": "Tue, 22 Dec 2026 14:02:46 +0000"
+      "source": "OpenAI Blog",
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -23,13 +23,6 @@
       "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
       "summary": "Release: llm-anthropic 0.32\n        \n\nAdded models claude-opus-5.6 and claude-sonnet-5.6 #110\n\n\n    \n    \n        Tags: llm, anthropic, claude",
       "published": "2026-12-22T23:53:09+00:00"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "How well do coding agents work on legacy code?",
-      "link": "https://corestory.ai/research/v3-benchmarks",
-      "summary": "Article URL: https://corestory.ai/research/v3-benchmarks\nComments URL: https://news.ycombinator.com/item?id=51024636\nPoints: 1\n# Comments: 0",
-      "published": "Wed, 23 Dec 2026 15:46:47 +0000"
     },
     {
       "source": "OpenAI Blog",
@@ -60,41 +53,6 @@
       "published": "Mon, 21 Dec 2026 05:44:00 GMT"
     },
     {
-      "source": "OpenAI Blog",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 20:03:38 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 16:00:35 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 17:53:30 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 09:55:26 +0000"
-    },
-    {
       "source": "Simon Willison (LLM/agents)",
       "title": "Quoting Artificial Analysis",
       "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -107,34 +65,6 @@
       "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free r",
       "published": "2026-12-21T23:47:39+00:00"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Agent Never Escaped the Sandbox, It Did Not Need To",
-      "link": "https://www.cybedefend.com/en/blog/ai-coding-agent-sandbox-escape",
-      "summary": "Article URL: https://www.cybedefend.com/en/blog/ai-coding-agent-sandbox-escape\nComments URL: https://news.ycombinator.com/item?id=51025951\nPoints: 1\n# Comments: 0",
-      "published": "Wed, 23 Dec 2026 17:18:33 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Catervas- Each project gets a separate agent with unique skills and connectors",
-      "link": "https://github.com/abdshaat/Catervas",
-      "summary": "Article URL: https://github.com/abdshaat/Catervas\nComments URL: https://news.ycombinator.com/item?id=51025416\nPoints: 2\n# Comments: 1",
-      "published": "Wed, 23 Dec 2026 16:40:15 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "A Claude Code plugin for people who miss coding",
-      "link": "https://github.com/goran-devetak/TaskTrail",
-      "summary": "Article URL: https://github.com/goran-devetak/TaskTrail\nComments URL: https://news.ycombinator.com/item?id=51024667\nPoints: 3\n# Comments: 1",
-      "published": "Wed, 23 Dec 2026 15:48:46 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Show HN: TokenMire – Polymorphic edge tarpit for AI hacking agent",
-      "link": "https://github.com/jmckinley/tokenmire",
-      "summary": "Article URL: https://github.com/jmckinley/tokenmire\nComments URL: https://news.ycombinator.com/item?id=51023746\nPoints: 1\n# Comments: 0",
-      "published": "Wed, 23 Dec 2026 14:44:37 +0000"
     },
     {
       "source": "Anthropic News",
@@ -166,24 +96,17 @@
     },
     {
       "source": "Google DeepMind",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "title": "[Falha ao buscar feed: not well-formed (invalid token): line 1, column 0]",
+      "link": "https://deepmind.google/blog/rss.xml",
       "summary": "",
-      "published": "Tue, 15 Dec 2026 18:01:30 +0000"
+      "published": ""
     },
     {
-      "source": "Google DeepMind",
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "published": "Fri, 11 Dec 2026 14:59:34 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "summary": "",
-      "published": "Thu, 10 Dec 2026 17:06:40 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "summary": "Datasette Edit (Datasette Advent Day 23)\nDatasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and",
+      "published": "2026-12-23T23:55:15+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -207,32 +130,11 @@
       "published": "2026-12-22T23:49:26+00:00"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "summary": "Datasette Files (Datasette Advent Day 21)\ndatasette-files is a plugin that adds file storage and management to Datasette.\nFile content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3.\nFiles can be attached to existing rows,",
-      "published": "2026-12-21T20:27:51+00:00"
-    },
-    {
       "source": "Hacker News - AI",
-      "title": "Code comments that are wrong about the number next to them",
-      "link": "https://cole-godfrey.github.io/whatis.nvim/comments.html",
-      "summary": "Article URL: https://cole-godfrey.github.io/whatis.nvim/comments.html\nComments URL: https://news.ycombinator.com/item?id=51025035\nPoints: 4\n# Comments: 0",
-      "published": "Wed, 23 Dec 2026 16:13:52 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Cryptogrep: Find and audit use of cryptographic APIs in your code base",
-      "link": "https://github.com/trailofbits/cryptogrep",
-      "summary": "Article URL: https://github.com/trailofbits/cryptogrep\nComments URL: https://news.ycombinator.com/item?id=51025008\nPoints: 5\n# Comments: 0",
-      "published": "Wed, 23 Dec 2026 16:12:05 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Why Study Computer Science When AI Can Write Code?",
-      "link": "https://inflected.org/posts/renewed-cs-degree/",
-      "summary": "Article URL: https://inflected.org/posts/renewed-cs-degree/\nComments URL: https://news.ycombinator.com/item?id=51023899\nPoints: 3\n# Comments: 0",
-      "published": "Wed, 23 Dec 2026 14:54:43 +0000"
+      "title": "[Falha ao buscar feed: HTTP Error 502: Bad Gateway]",
+      "link": "https://hnrss.org/newest?q=Claude+Code+OR+agent+harness+OR+subagent&count=25",
+      "summary": "",
+      "published": ""
     }
   ]
 }
