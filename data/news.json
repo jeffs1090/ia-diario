@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-29T18:21:08.118003+00:00",
-  "generated_at_display": "29/12/2026 18:21 UTC",
-  "total_items": 26,
+  "generated_at_utc": "2026-12-30T22:53:35.843116+00:00",
+  "generated_at_display": "30/12/2026 22:53 UTC",
+  "total_items": 19,
   "items": [
     {
       "source": "OpenAI Blog",
@@ -11,11 +11,11 @@
       "published": "Wed, 23 Dec 2026 00:00:00 GMT"
     },
     {
-      "source": "Google DeepMind",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "published": "Tue, 22 Dec 2026 14:02:46 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Jarvis",
+      "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had.\n\n    Tags: generative-ai, openai, 3d-printing, ai, llms",
+      "published": "2026-12-30T01:28:11+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -53,41 +53,6 @@
       "published": "Mon, 21 Dec 2026 05:44:00 GMT"
     },
     {
-      "source": "Google DeepMind",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "summary": "",
-      "published": "Sun, 27 Dec 2026 14:50:31 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 20:03:38 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "published": "Wed, 16 Dec 2026 16:00:35 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 17:53:30 +0000"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "summary": "",
-      "published": "Tue, 15 Dec 2026 09:55:26 +0000"
-    },
-    {
       "source": "Simon Willison (LLM/agents)",
       "title": "Endings and Beginnings",
       "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
@@ -100,13 +65,6 @@
       "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the mo",
       "published": "2026-12-26T05:10:47+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25)\nMy full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.\nThe plugin built in the video is data",
-      "published": "2026-12-25T11:31:54+00:00"
     },
     {
       "source": "Anthropic News",
@@ -138,17 +96,31 @@
     },
     {
       "source": "Google DeepMind",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "title": "[Falha ao buscar feed: not well-formed (invalid token): line 1, column 0]",
+      "link": "https://deepmind.google/blog/rss.xml",
       "summary": "",
-      "published": "Tue, 15 Dec 2026 18:01:30 +0000"
+      "published": ""
     },
     {
-      "source": "Google DeepMind",
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "published": "Fri, 11 Dec 2026 14:59:34 +0000"
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Quoting Helen Toner",
+      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.\n&mdash; Helen Toner, r",
+      "published": "2026-12-30T12:44:22+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Quoting Amos Wenger",
+      "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.\nFor me, it feels like I’ve graduated to a n",
+      "published": "2026-12-30T01:19:23+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Datasette video advent calendar retrospective",
+      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent cal",
+      "published": "2026-12-29T20:24:35+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -156,27 +128,6 @@
       "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "summary": "Publishing Git repos with a static site generator\nLovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \"dumb protocol\", which supports serving a read-only copy of a repository using static file ",
       "published": "2026-12-27T12:25:25+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Pelican brass band Christmas carols",
-      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\n\nDon't miss the diva pelican hidden in the gift box at the back of the scene!\n\n    Tags: claude",
-      "published": "2026-12-25T15:45:33+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "datasette-sparklines 0.1",
-      "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-      "summary": "Release: datasette-sparklines 0.1\n        The plugin I built while recording this video.\n\n    \n    \n        Tags: datasette",
-      "published": "2026-12-25T08:57:27+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\ndbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\nIn today's Datasette Advent video Alex shows how it works, its integration with",
-      "published": "2026-12-24T22:58:15+00:00"
     },
     {
       "source": "Hacker News - AI",
