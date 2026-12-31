@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-30T22:53:35.843116+00:00",
-  "generated_at_display": "30/12/2026 22:53 UTC",
-  "total_items": 19,
+  "generated_at_utc": "2026-12-31T18:17:42.516346+00:00",
+  "generated_at_display": "31/12/2026 18:17 UTC",
+  "total_items": 26,
   "items": [
     {
       "source": "OpenAI Blog",
@@ -23,6 +23,13 @@
       "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
       "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News.Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\nIt used to be that taking on technical debt was a ",
       "published": "2026-12-27T10:05:56+00:00"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "I set up Claude Code to build Garmin watch faces and games",
+      "link": "https://myday24.com/blog/how-i-build-garmin-watch-faces-with-ai-agents/",
+      "summary": "Article URL: https://myday24.com/blog/how-i-build-garmin-watch-faces-with-ai-agents/\nComments URL: https://news.ycombinator.com/item?id=51134792\nPoints: 1\n# Comments: 0",
+      "published": "Thu, 31 Dec 2026 16:16:54 +0000"
     },
     {
       "source": "OpenAI Blog",
@@ -65,6 +72,27 @@
       "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the mo",
       "published": "2026-12-26T05:10:47+00:00"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Anthropic keeps on chugging, includes spyware in Claude Desktop [video]",
+      "link": "https://www.youtube.com/watch?v=y982L9vAwN8",
+      "summary": "Article URL: https://www.youtube.com/watch?v=y982L9vAwN8\nComments URL: https://news.ycombinator.com/item?id=51136552\nPoints: 1\n# Comments: 0",
+      "published": "Thu, 31 Dec 2026 18:15:24 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Show HN: Quick Review.Review and understand code that agents write for yourself",
+      "link": "https://edisontrent17.github.io/quickreview/",
+      "summary": "Over the past year one of the biggest problems i was running into constantly was the code that agents write was quickly spiralling out of control . I needed  a way to review the output of agents and converse with it as I am building . Github pr's felt too slow and I wanted a more",
+      "published": "Thu, 31 Dec 2026 17:37:29 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Show HN: Maiar – a mindmap-like environment for multi-agent work",
+      "link": "https://github.com/freetonik/maiar",
+      "summary": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering.Most modern agentic tools look like Slack or email. Threads/chats/topics on the left, conversation in the middle, attachments/difs/et",
+      "published": "Thu, 31 Dec 2026 16:22:59 +0000"
     },
     {
       "source": "Anthropic News",
@@ -131,10 +159,31 @@
     },
     {
       "source": "Hacker News - AI",
-      "title": "[Falha ao buscar feed: HTTP Error 502: Bad Gateway]",
-      "link": "https://hnrss.org/newest?q=Claude+Code+OR+agent+harness+OR+subagent&count=25",
-      "summary": "",
-      "published": ""
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers\nComm",
+      "published": "Thu, 31 Dec 2026 16:22:24 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "Winc – A Fast, CPU-Rendered Code Editor Written in Rust",
+      "link": "https://winc.si/",
+      "summary": "Article URL: https://winc.si/\nComments URL: https://news.ycombinator.com/item?id=51134861\nPoints: 3\n# Comments: 1",
+      "published": "Thu, 31 Dec 2026 16:20:44 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "I've been buying unbanned Claude accounts for days. Here's what they're for",
+      "link": "https://chinatter.com/p/v2ex-1268945/",
+      "summary": "Article URL: https://chinatter.com/p/v2ex-1268945/\nComments URL: https://news.ycombinator.com/item?id=51134795\nPoints: 1\n# Comments: 0",
+      "published": "Thu, 31 Dec 2026 16:16:58 +0000"
+    },
+    {
+      "source": "Hacker News - AI",
+      "title": "We Stopped Doing Human Code Reviews. Here's What We Learned",
+      "link": "https://spin.atomicobject.com/replacing-human-code-review/",
+      "summary": "Article URL: https://spin.atomicobject.com/replacing-human-code-review/\nComments URL: https://news.ycombinator.com/item?id=51134341\nPoints: 3\n# Comments: 1",
+      "published": "Thu, 31 Dec 2026 15:47:46 +0000"
     }
   ]
 }
