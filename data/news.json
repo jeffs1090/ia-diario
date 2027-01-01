@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T18:17:42.516346+00:00",
-  "generated_at_display": "31/12/2026 18:17 UTC",
+  "generated_at_utc": "2027-01-01T18:36:15.442712+00:00",
+  "generated_at_display": "01/01/2027 18:36 UTC",
   "total_items": 26,
   "items": [
     {
@@ -11,25 +11,18 @@
       "published": "Wed, 23 Dec 2026 00:00:00 GMT"
     },
     {
+      "source": "Google DeepMind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "published": "Tue, 22 Dec 2026 14:02:46 +0000"
+    },
+    {
       "source": "Simon Willison (LLM/agents)",
       "title": "Jarvis",
       "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had.\n\n    Tags: generative-ai, openai, 3d-printing, ai, llms",
       "published": "2026-12-30T01:28:11+00:00"
-    },
-    {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News.Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\nIt used to be that taking on technical debt was a ",
-      "published": "2026-12-27T10:05:56+00:00"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "I set up Claude Code to build Garmin watch faces and games",
-      "link": "https://myday24.com/blog/how-i-build-garmin-watch-faces-with-ai-agents/",
-      "summary": "Article URL: https://myday24.com/blog/how-i-build-garmin-watch-faces-with-ai-agents/\nComments URL: https://news.ycombinator.com/item?id=51134792\nPoints: 1\n# Comments: 0",
-      "published": "Thu, 31 Dec 2026 16:16:54 +0000"
     },
     {
       "source": "OpenAI Blog",
@@ -60,39 +53,39 @@
       "published": "Mon, 21 Dec 2026 05:44:00 GMT"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Endings and Beginnings",
-      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "summary": "Endings and Beginnings\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\nI share Armin's concern that the people who have opted out of this new world are the people who's voices a",
-      "published": "2026-12-27T11:54:04+00:00"
+      "source": "Google DeepMind",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "published": "Sun, 27 Dec 2026 14:50:31 +0000"
     },
     {
-      "source": "Simon Willison (LLM/agents)",
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the mo",
-      "published": "2026-12-26T05:10:47+00:00"
+      "source": "Google DeepMind",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 20:03:38 +0000"
     },
     {
-      "source": "Hacker News - AI",
-      "title": "Anthropic keeps on chugging, includes spyware in Claude Desktop [video]",
-      "link": "https://www.youtube.com/watch?v=y982L9vAwN8",
-      "summary": "Article URL: https://www.youtube.com/watch?v=y982L9vAwN8\nComments URL: https://news.ycombinator.com/item?id=51136552\nPoints: 1\n# Comments: 0",
-      "published": "Thu, 31 Dec 2026 18:15:24 +0000"
+      "source": "Google DeepMind",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 16:00:35 +0000"
     },
     {
-      "source": "Hacker News - AI",
-      "title": "Show HN: Quick Review.Review and understand code that agents write for yourself",
-      "link": "https://edisontrent17.github.io/quickreview/",
-      "summary": "Over the past year one of the biggest problems i was running into constantly was the code that agents write was quickly spiralling out of control . I needed  a way to review the output of agents and converse with it as I am building . Github pr's felt too slow and I wanted a more",
-      "published": "Thu, 31 Dec 2026 17:37:29 +0000"
+      "source": "Google DeepMind",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 17:53:30 +0000"
     },
     {
-      "source": "Hacker News - AI",
-      "title": "Show HN: Maiar – a mindmap-like environment for multi-agent work",
-      "link": "https://github.com/freetonik/maiar",
-      "summary": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering.Most modern agentic tools look like Slack or email. Threads/chats/topics on the left, conversation in the middle, attachments/difs/et",
-      "published": "Thu, 31 Dec 2026 16:22:59 +0000"
+      "source": "Google DeepMind",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 09:55:26 +0000"
     },
     {
       "source": "Anthropic News",
@@ -124,10 +117,38 @@
     },
     {
       "source": "Google DeepMind",
-      "title": "[Falha ao buscar feed: not well-formed (invalid token): line 1, column 0]",
-      "link": "https://deepmind.google/blog/rss.xml",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "summary": "",
-      "published": ""
+      "published": "Tue, 15 Dec 2026 18:01:30 +0000"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "published": "Fri, 11 Dec 2026 14:59:34 +0000"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Quoting Ben Collins",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It al",
+      "published": "2027-01-01T01:39:12+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "unkernel",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "summary": "unkernel\nunkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.\nI've previously experimented with v86 for running Linux in WebAssembly,",
+      "published": "2026-12-31T23:47:39+00:00"
+    },
+    {
+      "source": "Simon Willison (LLM/agents)",
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model.\nSpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.\nTheir ",
+      "published": "2026-12-31T23:33:36+00:00"
     },
     {
       "source": "Simon Willison (LLM/agents)",
@@ -159,31 +180,10 @@
     },
     {
       "source": "Hacker News - AI",
-      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-      "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers\nComm",
-      "published": "Thu, 31 Dec 2026 16:22:24 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "Winc – A Fast, CPU-Rendered Code Editor Written in Rust",
-      "link": "https://winc.si/",
-      "summary": "Article URL: https://winc.si/\nComments URL: https://news.ycombinator.com/item?id=51134861\nPoints: 3\n# Comments: 1",
-      "published": "Thu, 31 Dec 2026 16:20:44 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "I've been buying unbanned Claude accounts for days. Here's what they're for",
-      "link": "https://chinatter.com/p/v2ex-1268945/",
-      "summary": "Article URL: https://chinatter.com/p/v2ex-1268945/\nComments URL: https://news.ycombinator.com/item?id=51134795\nPoints: 1\n# Comments: 0",
-      "published": "Thu, 31 Dec 2026 16:16:58 +0000"
-    },
-    {
-      "source": "Hacker News - AI",
-      "title": "We Stopped Doing Human Code Reviews. Here's What We Learned",
-      "link": "https://spin.atomicobject.com/replacing-human-code-review/",
-      "summary": "Article URL: https://spin.atomicobject.com/replacing-human-code-review/\nComments URL: https://news.ycombinator.com/item?id=51134341\nPoints: 3\n# Comments: 1",
-      "published": "Thu, 31 Dec 2026 15:47:46 +0000"
+      "title": "[Falha ao buscar feed: HTTP Error 502: Bad Gateway]",
+      "link": "https://hnrss.org/newest?q=Claude+Code+OR+agent+harness+OR+subagent&count=25",
+      "summary": "",
+      "published": ""
     }
   ]
 }
